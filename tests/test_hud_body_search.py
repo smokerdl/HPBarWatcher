@@ -106,7 +106,7 @@ class BodyOnlyHudSearchTests(unittest.TestCase):
 
         # Reproduce the 3x2 sandy-texture mask centred on the HP/ES left side.
         yy, xx = np.indices((2, 3))
-        grain = ((xx * 17 + yy * 31 + bx - 2 * 7 + by + 1 * 11) % 13 - 6) * 2
+        grain = ((xx * 17 + yy * 31 + (bx - 2) * 7 + (by + 1) * 11) % 13 - 6) * 2
         patch = np.asarray((174, 146, 111), dtype=np.int16)[None, None, :] + grain[:, :, None]
         image[by + 1:by + 3, bx:bx + 1, :] = np.clip(
             patch[:, 2:3, :], 0, 255
