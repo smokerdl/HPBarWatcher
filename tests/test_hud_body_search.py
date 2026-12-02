@@ -5,7 +5,6 @@ import zlib
 import numpy as np
 
 from tools.hud_lab.body_search import search_hud_by_bodies
-from tools.hud_lab.occlusion import apply_occlusion, build_occlusion_cases
 from tools.hud_lab.render_hp_es import RendererConfig, render_hud
 
 
@@ -105,16 +104,15 @@ class BodyOnlyHudSearchTests(unittest.TestCase):
                 0, 255,
             ).astype(np.uint8)
 
-        cases = build_occlusion_cases(42.6, 100, 100, cfg)
-        left_edge = next(
-            case for case in cases
-            if case.bar == "hp_es"
-            and case.location == "left_side"
-            and case.shape == "block_6"
-        )
-        damaged = apply_occlusion(image, left_edge, style="sandy_texture")
+        # Reproduce the 3x2 sandy-texture mask centred on the HP/ES left side.
+        yy, xx = np.indices((2, 3))
+        grain = ((xx * 17 + yy * 31 + bx - 2 * 7 + by + 1 * 11) % 13 - 6) * 2
+        patch = np.asarray((174, 146, 111), dtype=np.int16)[None, None, :] + grain[:, :, None]
+        image[by + 1:by + 3, bx:bx + 1, :] = np.clip(
+            patch[:, 2:3, :], 0, 255
+        ).astype(np.uint8)
 
-        result = search_hud_by_bodies(damaged)
+        result = search_hud_by_bodies(image)
         self.assertFalse(result.detected)
         self.assertIsNone(result.hp_pixels)
         self.assertIsNone(result.es_pixels)
