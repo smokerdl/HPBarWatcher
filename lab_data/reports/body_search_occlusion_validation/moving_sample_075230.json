@@ -1,0 +1,96 @@
+{
+  "source": "Снимок экрана 2026-12-02 075230.png",
+  "baseline": [
+    11,
+    11,
+    82,
+    82,
+    82
+  ],
+  "cases": [
+    {
+      "insert": [
+        0,
+        0
+      ],
+      "expected": [
+        11,
+        11
+      ],
+      "actual": [
+        11,
+        11
+      ],
+      "pixels_expected": [
+        82,
+        82,
+        82
+      ],
+      "pixels_actual": [
+        82,
+        82,
+        82
+      ],
+      "detected": true,
+      "candidate_count": 3,
+      "margin": 0.15162601626016262,
+      "ok": true
+    },
+    {
+      "insert": [
+        35,
+        30
+      ],
+      "expected": [
+        46,
+        41
+      ],
+      "actual": [
+        46,
+        41
+      ],
+      "pixels_expected": [
+        82,
+        82,
+        82
+      ],
+      "pixels_actual": [
+        82,
+        82,
+        82
+      ],
+      "detected": true,
+      "candidate_count": 3,
+      "margin": 0.15162601626016262,
+      "ok": true
+    },
+    {
+      "insert": [
+        70,
+        55
+      ],
+      "expected": [
+        81,
+        66
+      ],
+      "actual": [
+        81,
+        66
+      ],
+      "pixels_expected": [
+        82,
+        82,
+        82
+      ],
+      "pixels_actual": [
+        82,
+        82,
+        82
+      ],
+      "detected": true,
+      "candidate_count": 3,
+      "margin": 0.15162601626016262,
+      "ok": true
+    }
+  ]
+}

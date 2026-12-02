@@ -1,0 +1,10 @@
+{"source": "Снимок экрана 2026-12-01 125659.png", "size": [98, 27], "baseline_px": [35, 82, 82], "origin": [5, 7], "cases": 2080, "total_done": 2080}
+{"source": "Снимок экрана 2026-12-01 131438.png", "size": [108, 39], "baseline_px": [82, 41, 82], "origin": [10, 16], "cases": 2080, "total_done": 4160}
+{"source": "Снимок экрана 2026-12-01 132457.png", "size": [98, 28], "baseline_px": [82, 0, 82], "origin": [6, 6], "cases": 2080, "total_done": 6240}
+{"source": "Снимок экрана 2026-12-01 145129.png", "size": [101, 30], "baseline_px": [43, 0, 82], "origin": [8, 8], "cases": 2080, "total_done": 8320}
+{"source": "Снимок экрана 2026-12-01 165602.png", "size": [107, 32], "baseline_px": [82, 0, 45], "origin": [8, 10], "cases": 2080, "total_done": 10400}
+{"source": "Снимок экрана 2026-12-01 174340.png", "size": [104, 34], "baseline_px": [30, 82, 82], "origin": [9, 11], "cases": 2080, "total_done": 12480}
+{"source": "Снимок экрана 2026-12-02 075230.png", "size": [107, 35], "baseline_px": [82, 82, 82], "origin": [11, 11], "cases": 2080, "total_done": 14560}
+{"source": "Снимок экрана 2026-12-02 075329.png", "size": [110, 34], "baseline_px": [82, 82, 82], "origin": [10, 11], "cases": 2080, "total_done": 16640}
+{"source": "Снимок экрана 2026-12-02 075559.png", "size": [108, 33], "baseline_px": [82, 82, 82], "origin": [10, 9], "cases": 2080, "total_done": 18720}
+{"complete": true, "output": "C:\\Dev\\HPBarWatcher\\lab_data\\reports\\frame_policy_comparison", "cases": 18720, "stats": {"current": {"cases": 18720, "detected": 1307, "rejected": 17413, "wrong": 7, "accepted_no_body_overlap": 794, "accepted_body_overlap": 513, "accepted_body_overlap_wrong": 0, "accepted_body_overlap_correct": 0, "max_abs_resource_error": 1}, "body_only": {"cases": 18720, "detected": 10358, "rejected": 8362, "wrong": 46, "accepted_no_body_overlap": 8787, "accepted_body_overlap": 1571, "accepted_body_overlap_wrong": 46, "accepted_body_overlap_correct": 1525, "max_abs_resource_error": 1}}, "diff": {"body_only_accepts_current_rejects": 9061, "current_accepts_body_only_rejects": 10}}

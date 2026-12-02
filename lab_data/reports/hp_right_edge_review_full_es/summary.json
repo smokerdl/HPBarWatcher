@@ -1,0 +1,232 @@
+{
+  "state": {
+    "hp": 100,
+    "es": 100,
+    "mana": 100
+  },
+  "method": "translation fit minimizing mean RGB absolute error on HP/ES and Mana body only; frame/background excluded",
+  "results": [
+    {
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "source_size": [
+        107,
+        35
+      ],
+      "template_origin": [
+        3,
+        3
+      ],
+      "fit_score": 0.2073,
+      "hp_body_fit": 0.2179,
+      "mana_body_fit": 0.1967,
+      "hp_es_body": {
+        "mae": 0.2179,
+        "max": 2,
+        "exact_pixels": 221,
+        "total_pixels": 410
+      },
+      "hp_es_last_column": {
+        "mae": 0.2667,
+        "max": 1,
+        "exact_pixels": 2,
+        "total_pixels": 5
+      },
+      "hp_es_top_frame": {
+        "mae": 0.2403,
+        "max": 12,
+        "exact_pixels": 71,
+        "total_pixels": 86
+      },
+      "hp_es_bottom_frame": {
+        "mae": 0.4302,
+        "max": 11,
+        "exact_pixels": 75,
+        "total_pixels": 172
+      },
+      "hp_es_right_frame": {
+        "mae": 1.8333,
+        "max": 12,
+        "exact_pixels": 10,
+        "total_pixels": 16
+      },
+      "mana_body": {
+        "mae": 0.1967,
+        "max": 4,
+        "exact_pixels": 239,
+        "total_pixels": 410
+      },
+      "mana_last_column": {
+        "mae": 0.6,
+        "max": 4,
+        "exact_pixels": 3,
+        "total_pixels": 5
+      },
+      "mana_top_frame": {
+        "mae": 0.0853,
+        "max": 5,
+        "exact_pixels": 81,
+        "total_pixels": 86
+      },
+      "mana_bottom_frame": {
+        "mae": 67.2442,
+        "max": 255,
+        "exact_pixels": 75,
+        "total_pixels": 172
+      },
+      "mana_right_frame": {
+        "mae": 12.7917,
+        "max": 121,
+        "exact_pixels": 10,
+        "total_pixels": 16
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "source_size": [
+        110,
+        34
+      ],
+      "template_origin": [
+        2,
+        3
+      ],
+      "fit_score": 0.2073,
+      "hp_body_fit": 0.2179,
+      "mana_body_fit": 0.1967,
+      "hp_es_body": {
+        "mae": 0.2179,
+        "max": 2,
+        "exact_pixels": 221,
+        "total_pixels": 410
+      },
+      "hp_es_last_column": {
+        "mae": 0.2667,
+        "max": 1,
+        "exact_pixels": 2,
+        "total_pixels": 5
+      },
+      "hp_es_top_frame": {
+        "mae": 0.2907,
+        "max": 12,
+        "exact_pixels": 71,
+        "total_pixels": 86
+      },
+      "hp_es_bottom_frame": {
+        "mae": 1.3023,
+        "max": 69,
+        "exact_pixels": 75,
+        "total_pixels": 172
+      },
+      "hp_es_right_frame": {
+        "mae": 6.1875,
+        "max": 69,
+        "exact_pixels": 10,
+        "total_pixels": 16
+      },
+      "mana_body": {
+        "mae": 0.1967,
+        "max": 4,
+        "exact_pixels": 239,
+        "total_pixels": 410
+      },
+      "mana_last_column": {
+        "mae": 0.6,
+        "max": 4,
+        "exact_pixels": 3,
+        "total_pixels": 5
+      },
+      "mana_top_frame": {
+        "mae": 0.1473,
+        "max": 8,
+        "exact_pixels": 80,
+        "total_pixels": 86
+      },
+      "mana_bottom_frame": {
+        "mae": 15.2888,
+        "max": 105,
+        "exact_pixels": 75,
+        "total_pixels": 172
+      },
+      "mana_right_frame": {
+        "mae": 8.0,
+        "max": 70,
+        "exact_pixels": 10,
+        "total_pixels": 16
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "source_size": [
+        108,
+        33
+      ],
+      "template_origin": [
+        2,
+        1
+      ],
+      "fit_score": 0.2073,
+      "hp_body_fit": 0.2179,
+      "mana_body_fit": 0.1967,
+      "hp_es_body": {
+        "mae": 0.2179,
+        "max": 2,
+        "exact_pixels": 221,
+        "total_pixels": 410
+      },
+      "hp_es_last_column": {
+        "mae": 0.2667,
+        "max": 1,
+        "exact_pixels": 2,
+        "total_pixels": 5
+      },
+      "hp_es_top_frame": {
+        "mae": 0.4109,
+        "max": 14,
+        "exact_pixels": 71,
+        "total_pixels": 86
+      },
+      "hp_es_bottom_frame": {
+        "mae": 0.6764,
+        "max": 26,
+        "exact_pixels": 75,
+        "total_pixels": 172
+      },
+      "hp_es_right_frame": {
+        "mae": 2.0417,
+        "max": 17,
+        "exact_pixels": 10,
+        "total_pixels": 16
+      },
+      "mana_body": {
+        "mae": 0.1967,
+        "max": 4,
+        "exact_pixels": 239,
+        "total_pixels": 410
+      },
+      "mana_last_column": {
+        "mae": 0.6,
+        "max": 4,
+        "exact_pixels": 3,
+        "total_pixels": 5
+      },
+      "mana_top_frame": {
+        "mae": 0.1434,
+        "max": 6,
+        "exact_pixels": 80,
+        "total_pixels": 86
+      },
+      "mana_bottom_frame": {
+        "mae": 77.1957,
+        "max": 255,
+        "exact_pixels": 75,
+        "total_pixels": 172
+      },
+      "mana_right_frame": {
+        "mae": 17.4375,
+        "max": 172,
+        "exact_pixels": 10,
+        "total_pixels": 16
+      }
+    }
+  ]
+}

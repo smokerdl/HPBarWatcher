@@ -1,0 +1,239 @@
+{
+  "images": [
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "baseline_detected": true,
+      "position": [
+        5,
+        7
+      ],
+      "body_origin": [
+        7,
+        8
+      ],
+      "truth_pixels": {
+        "hp": 35,
+        "es": 82,
+        "mana": 82
+      },
+      "offset": [
+        -3,
+        -1
+      ],
+      "case_count": 208
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "baseline_detected": true,
+      "position": [
+        10,
+        16
+      ],
+      "body_origin": [
+        12,
+        17
+      ],
+      "truth_pixels": {
+        "hp": 82,
+        "es": 41,
+        "mana": 82
+      },
+      "offset": [
+        2,
+        8
+      ],
+      "case_count": 208
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "baseline_detected": true,
+      "position": [
+        6,
+        6
+      ],
+      "body_origin": [
+        8,
+        7
+      ],
+      "truth_pixels": {
+        "hp": 82,
+        "es": 0,
+        "mana": 82
+      },
+      "offset": [
+        -2,
+        -2
+      ],
+      "case_count": 208
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "baseline_detected": true,
+      "position": [
+        8,
+        8
+      ],
+      "body_origin": [
+        10,
+        9
+      ],
+      "truth_pixels": {
+        "hp": 43,
+        "es": 0,
+        "mana": 82
+      },
+      "offset": [
+        0,
+        0
+      ],
+      "case_count": 208
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "baseline_detected": true,
+      "position": [
+        8,
+        10
+      ],
+      "body_origin": [
+        10,
+        11
+      ],
+      "truth_pixels": {
+        "hp": 82,
+        "es": 0,
+        "mana": 45
+      },
+      "offset": [
+        0,
+        2
+      ],
+      "case_count": 208
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "baseline_detected": true,
+      "position": [
+        9,
+        11
+      ],
+      "body_origin": [
+        11,
+        12
+      ],
+      "truth_pixels": {
+        "hp": 30,
+        "es": 82,
+        "mana": 82
+      },
+      "offset": [
+        1,
+        3
+      ],
+      "case_count": 208
+    }
+  ],
+  "totals": {
+    "cases": 12480,
+    "body_overlap_cases": 6600,
+    "body_overlap_rejected": 5496,
+    "body_overlap_accepted_correct": 1082,
+    "body_overlap_accepted_wrong": 22,
+    "outside_body_accepted_correct": 5880,
+    "outside_body_rejected": 0
+  },
+  "by_style": {
+    "magenta": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 660,
+      "overlap_accepted_correct": 0,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "sandy_flat": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 660,
+      "overlap_accepted_correct": 0,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "dark_brown_flat": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 626,
+      "overlap_accepted_correct": 24,
+      "overlap_accepted_wrong": 10,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "charcoal_flat": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 628,
+      "overlap_accepted_correct": 32,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "hp_green_flat": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 529,
+      "overlap_accepted_correct": 131,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "mana_blue_flat": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 495,
+      "overlap_accepted_correct": 165,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "sandy_texture": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 660,
+      "overlap_accepted_correct": 0,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "muted_texture": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 628,
+      "overlap_accepted_correct": 32,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "soft_tint": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 0,
+      "overlap_accepted_correct": 660,
+      "overlap_accepted_wrong": 0,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    },
+    "palette_confuser": {
+      "cases": 1248,
+      "body_overlap_cases": 660,
+      "overlap_rejected": 610,
+      "overlap_accepted_correct": 38,
+      "overlap_accepted_wrong": 12,
+      "outside_body_accepted_correct": 588,
+      "outside_body_rejected": 0
+    }
+  },
+  "anomalies": [],
+  "report": "C:\\Dev\\HPBarWatcher\\lab_data\\reports\\body_search_occlusion_validation\\summary.json"
+}

@@ -1,0 +1,7 @@
+{
+  "total_rows": 12,
+  "occlusion_cases": 12,
+  "correctly_rejected": 12,
+  "not_rejected": [],
+  "report": "C:\\Dev\\HPBarWatcher\\lab_data\\reports\\body_search_occlusion_validation\\branch_algorithm_six_refs_left_edge.json"
+}

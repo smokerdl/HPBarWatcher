@@ -1,0 +1,208 @@
+{"case": "hp_es__body_interior__pixel_1", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_interior__line_2h", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_interior__line_2v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_interior__block_4", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_interior__line_4v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_interior__line_5h", "overlap": 5, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_interior__line_5v", "overlap": 5, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_interior__block_6", "overlap": 6, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__hp_fill_boundary__pixel_1", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__hp_fill_boundary__line_2h", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__hp_fill_boundary__line_2v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__hp_fill_boundary__block_4", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__hp_fill_boundary__line_4v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__hp_fill_boundary__line_5h", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__hp_fill_boundary__line_5v", "overlap": 5, "detected": true, "pixels": [81, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__hp_fill_boundary__block_6", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__es_fill_boundary__pixel_1", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__es_fill_boundary__line_2h", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__es_fill_boundary__line_2v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__es_fill_boundary__block_4", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__es_fill_boundary__line_4v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__es_fill_boundary__line_5h", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__es_fill_boundary__line_5v", "overlap": 5, "detected": true, "pixels": [81, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__es_fill_boundary__block_6", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_top_row__pixel_1", "overlap": 1, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_top_row__line_2h", "overlap": 2, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_top_row__line_2v", "overlap": 1, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_top_row__block_4", "overlap": 2, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_top_row__line_4v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_top_row__line_5h", "overlap": 5, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_top_row__line_5v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_top_row__block_6", "overlap": 3, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_bottom_row__pixel_1", "overlap": 1, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_bottom_row__line_2h", "overlap": 2, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_bottom_row__line_2v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_bottom_row__block_4", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_bottom_row__line_4v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_bottom_row__line_5h", "overlap": 5, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__body_bottom_row__line_5v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__body_bottom_row__block_6", "overlap": 6, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__top_frame__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_frame__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_frame__line_2v", "overlap": 1, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_frame__block_4", "overlap": 2, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_frame__line_4v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__top_frame__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_frame__line_5v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__top_frame__block_6", "overlap": 3, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_frame__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_frame__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_frame__line_2v", "overlap": 1, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_frame__block_4", "overlap": 2, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_frame__line_4v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__bottom_frame__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_frame__line_5v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__bottom_frame__block_6", "overlap": 3, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__left_side__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__left_side__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__left_side__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__left_side__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__left_side__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__left_side__line_5h", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__left_side__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__left_side__block_6", "overlap": 2, "detected": true, "pixels": [81, 81, 81], "xy": [11, 11]}
+{"case": "hp_es__right_side__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__right_side__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__right_side__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__right_side__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__right_side__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__right_side__line_5h", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__right_side__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__right_side__block_6", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__top_left_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_left_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_left_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_left_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_left_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_left_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_left_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_left_corner__block_6", "overlap": 1, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__top_right_corner__block_6", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__bottom_left_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_left_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_left_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_left_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_left_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_left_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_left_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_left_corner__block_6", "overlap": 1, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_right_corner__block_6", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__bottom_shadow__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_shadow__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_shadow__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_shadow__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_shadow__line_4v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__bottom_shadow__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "hp_es__bottom_shadow__line_5v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "hp_es__bottom_shadow__block_6", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__body_interior__pixel_1", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_interior__line_2h", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_interior__line_2v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_interior__block_4", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_interior__line_4v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_interior__line_5h", "overlap": 5, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_interior__line_5v", "overlap": 5, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_interior__block_6", "overlap": 6, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__mana_fill_boundary__pixel_1", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__mana_fill_boundary__line_2h", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__mana_fill_boundary__line_2v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__mana_fill_boundary__block_4", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__mana_fill_boundary__line_4v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__mana_fill_boundary__line_5h", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__mana_fill_boundary__line_5v", "overlap": 5, "detected": true, "pixels": [82, 82, 81], "xy": [10, 11]}
+{"case": "mana__mana_fill_boundary__block_6", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__pixel_1", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__line_2h", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__line_2v", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__block_4", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__line_4v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__line_5h", "overlap": 5, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__line_5v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_top_row__block_6", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__pixel_1", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__line_2h", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__line_2v", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__block_4", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__line_4v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__line_5h", "overlap": 5, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__line_5v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__body_bottom_row__block_6", "overlap": 6, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__top_frame__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_frame__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_frame__line_2v", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__top_frame__block_4", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__top_frame__line_4v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__top_frame__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_frame__line_5v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__top_frame__block_6", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__bottom_frame__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_frame__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_frame__line_2v", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__bottom_frame__block_4", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__bottom_frame__line_4v", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__bottom_frame__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_frame__line_5v", "overlap": 4, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__bottom_frame__block_6", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__left_side__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__left_side__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__left_side__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__left_side__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__left_side__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__left_side__line_5h", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__left_side__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__left_side__block_6", "overlap": 2, "detected": true, "pixels": [81, 81, 81], "xy": [11, 11]}
+{"case": "mana__right_side__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__right_side__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__right_side__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__right_side__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__right_side__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__right_side__line_5h", "overlap": 3, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__right_side__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__right_side__block_6", "overlap": 2, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__top_left_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_left_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_left_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_left_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_left_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_left_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_left_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_left_corner__block_6", "overlap": 1, "detected": true, "pixels": [81, 81, 81], "xy": [11, 11]}
+{"case": "mana__top_right_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_right_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_right_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_right_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_right_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_right_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_right_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__top_right_corner__block_6", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}
+{"case": "mana__bottom_left_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_left_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_left_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_left_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_left_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_left_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_left_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_left_corner__block_6", "overlap": 1, "detected": true, "pixels": [81, 81, 81], "xy": [11, 11]}
+{"case": "mana__bottom_right_corner__pixel_1", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_right_corner__line_2h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_right_corner__line_2v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_right_corner__block_4", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_right_corner__line_4v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_right_corner__line_5h", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_right_corner__line_5v", "overlap": 0, "detected": true, "pixels": [82, 82, 82], "xy": [10, 11]}
+{"case": "mana__bottom_right_corner__block_6", "overlap": 1, "detected": false, "pixels": [null, null, null], "xy": null}

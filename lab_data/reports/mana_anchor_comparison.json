@@ -1,0 +1,2628 @@
+{
+  "purpose": "Side-by-side comparison: prior joint body search vs Mana-only coordinate anchor.",
+  "old_algorithm": "feature/hud-body-search body_search.py, independent component alignment",
+  "new_algorithm": "Mana-only global scan; HP/ES checked only at Mana-derived position",
+  "thresholds": {
+    "max_channel_delta": 36,
+    "max_mean_absolute_error": 12.0,
+    "ambiguity_margin": 0.1
+  },
+  "summary": {
+    "test_count": 51,
+    "suites": {
+      "clean_original": {
+        "old_joint": {
+          "tested": 9,
+          "detected": 9,
+          "correct": 9,
+          "rejected": 0,
+          "wrong_accept": 0
+        },
+        "mana_anchor": {
+          "tested": 9,
+          "detected": 9,
+          "correct": 9,
+          "rejected": 0,
+          "wrong_accept": 0
+        }
+      },
+      "hp_es_left_edge_sandy_block_6": {
+        "old_joint": {
+          "tested": 12,
+          "detected": 0,
+          "correct": 0,
+          "rejected": 12,
+          "wrong_accept": 0
+        },
+        "mana_anchor": {
+          "tested": 12,
+          "detected": 12,
+          "correct": 0,
+          "rejected": 0,
+          "wrong_accept": 12
+        }
+      },
+      "mana_left_edge_sandy_block_6": {
+        "old_joint": {
+          "tested": 12,
+          "detected": 0,
+          "correct": 0,
+          "rejected": 12,
+          "wrong_accept": 0
+        },
+        "mana_anchor": {
+          "tested": 12,
+          "detected": 12,
+          "correct": 0,
+          "rejected": 0,
+          "wrong_accept": 12
+        }
+      },
+      "moving_clean": {
+        "old_joint": {
+          "tested": 18,
+          "detected": 18,
+          "correct": 18,
+          "rejected": 0,
+          "wrong_accept": 0
+        },
+        "mana_anchor": {
+          "tested": 18,
+          "detected": 18,
+          "correct": 18,
+          "rejected": 0,
+          "wrong_accept": 0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "image_size": [
+        98,
+        27
+      ],
+      "expected_xy": [
+        5,
+        7
+      ],
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          5,
+          7
+        ],
+        "pixels": [
+          35,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.1516260162601626
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          5,
+          7
+        ],
+        "pixels": [
+          35,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "image_size": [
+        108,
+        39
+      ],
+      "expected_xy": [
+        10,
+        16
+      ],
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          16
+        ],
+        "pixels": [
+          82,
+          41,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15243902439024387
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          16
+        ],
+        "pixels": [
+          82,
+          41,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "image_size": [
+        98,
+        28
+      ],
+      "expected_xy": [
+        6,
+        6
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          6,
+          6
+        ],
+        "pixels": [
+          82,
+          0,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15447154471544716
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          6,
+          6
+        ],
+        "pixels": [
+          82,
+          0,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "image_size": [
+        101,
+        30
+      ],
+      "expected_xy": [
+        8,
+        8
+      ],
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          8
+        ],
+        "pixels": [
+          43,
+          0,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15447154471544716
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          8
+        ],
+        "pixels": [
+          43,
+          0,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "image_size": [
+        107,
+        32
+      ],
+      "expected_xy": [
+        8,
+        10
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          10
+        ],
+        "pixels": [
+          82,
+          0,
+          45
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15528455284552845
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          10
+        ],
+        "pixels": [
+          82,
+          0,
+          45
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14390243902439026
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "image_size": [
+        104,
+        34
+      ],
+      "expected_xy": [
+        9,
+        11
+      ],
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          9,
+          11
+        ],
+        "pixels": [
+          30,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          9,
+          11
+        ],
+        "pixels": [
+          30,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "image_size": [
+        107,
+        35
+      ],
+      "expected_xy": [
+        11,
+        11
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          11,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          11,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "image_size": [
+        110,
+        34
+      ],
+      "expected_xy": [
+        10,
+        11
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "clean_original",
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "image_size": [
+        108,
+        33
+      ],
+      "expected_xy": [
+        10,
+        9
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          9
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          9
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        5,
+        7
+      ],
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          5,
+          7
+        ],
+        "pixels": [
+          35,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.1516260162601626
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          5,
+          7
+        ],
+        "pixels": [
+          35,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        40,
+        37
+      ],
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          40,
+          37
+        ],
+        "pixels": [
+          35,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.1516260162601626
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          40,
+          37
+        ],
+        "pixels": [
+          35,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        10,
+        16
+      ],
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          16
+        ],
+        "pixels": [
+          82,
+          41,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15243902439024387
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          16
+        ],
+        "pixels": [
+          82,
+          41,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        45,
+        46
+      ],
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          45,
+          46
+        ],
+        "pixels": [
+          82,
+          41,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15243902439024387
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          45,
+          46
+        ],
+        "pixels": [
+          82,
+          41,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        6,
+        6
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          6,
+          6
+        ],
+        "pixels": [
+          82,
+          0,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15447154471544716
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          6,
+          6
+        ],
+        "pixels": [
+          82,
+          0,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        41,
+        36
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          41,
+          36
+        ],
+        "pixels": [
+          82,
+          0,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15447154471544716
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          41,
+          36
+        ],
+        "pixels": [
+          82,
+          0,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        8,
+        8
+      ],
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          8
+        ],
+        "pixels": [
+          43,
+          0,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15447154471544716
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          8
+        ],
+        "pixels": [
+          43,
+          0,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        43,
+        38
+      ],
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          43,
+          38
+        ],
+        "pixels": [
+          43,
+          0,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15447154471544716
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          43,
+          38
+        ],
+        "pixels": [
+          43,
+          0,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        8,
+        10
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          10
+        ],
+        "pixels": [
+          82,
+          0,
+          45
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15528455284552845
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          8,
+          10
+        ],
+        "pixels": [
+          82,
+          0,
+          45
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14390243902439026
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        43,
+        40
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          43,
+          40
+        ],
+        "pixels": [
+          82,
+          0,
+          45
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15528455284552845
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          43,
+          40
+        ],
+        "pixels": [
+          82,
+          0,
+          45
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14390243902439026
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        9,
+        11
+      ],
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          9,
+          11
+        ],
+        "pixels": [
+          30,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          9,
+          11
+        ],
+        "pixels": [
+          30,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        44,
+        41
+      ],
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          44,
+          41
+        ],
+        "pixels": [
+          30,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          44,
+          41
+        ],
+        "pixels": [
+          30,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        11,
+        11
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          11,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          11,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        46,
+        41
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          46,
+          41
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          46,
+          41
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        10,
+        11
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          11
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        45,
+        41
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          45,
+          41
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          45,
+          41
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "insert": [
+        0,
+        0
+      ],
+      "expected_xy": [
+        10,
+        9
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          9
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          10,
+          9
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "moving_clean",
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "insert": [
+        35,
+        30
+      ],
+      "expected_xy": [
+        45,
+        39
+      ],
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "old": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          45,
+          39
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana",
+        "score_margin": 0.15162601626016262
+      },
+      "mana_anchor": {
+        "status": "correct",
+        "detected": true,
+        "candidate_count": 3,
+        "xy": [
+          45,
+          39
+        ],
+        "pixels": [
+          82,
+          82,
+          82
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.14227642276422767
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 5,
+        "y": 9,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        5,
+        7
+      ],
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.18292682926829268
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          6,
+          7
+        ],
+        "pixels": [
+          34,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.18211382113821134
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 40,
+        "y": 39,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        40,
+        37
+      ],
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.18292682926829268
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          41,
+          37
+        ],
+        "pixels": [
+          34,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.18211382113821134
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 10,
+        "y": 18,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        10,
+        16
+      ],
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17357723577235779
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          11,
+          16
+        ],
+        "pixels": [
+          81,
+          40,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16585365853658535
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 45,
+        "y": 48,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        45,
+        46
+      ],
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17357723577235779
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          46,
+          46
+        ],
+        "pixels": [
+          81,
+          40,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16585365853658535
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 6,
+        "y": 8,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        6,
+        6
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17723577235772353
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          7,
+          6
+        ],
+        "pixels": [
+          81,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16829268292682925
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 41,
+        "y": 38,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        41,
+        36
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17723577235772353
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          42,
+          36
+        ],
+        "pixels": [
+          81,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16829268292682925
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 8,
+        "y": 10,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        8,
+        8
+      ],
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17601626016260158
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          9,
+          8
+        ],
+        "pixels": [
+          42,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.165040650406504
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 43,
+        "y": 40,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        43,
+        38
+      ],
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17601626016260158
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          44,
+          38
+        ],
+        "pixels": [
+          42,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.165040650406504
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 8,
+        "y": 12,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        8,
+        10
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.16910569105691053
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          9,
+          10
+        ],
+        "pixels": [
+          81,
+          0,
+          44
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.15203252032520326
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 43,
+        "y": 42,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        43,
+        40
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.16910569105691053
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          44,
+          40
+        ],
+        "pixels": [
+          81,
+          0,
+          44
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.15203252032520326
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 9,
+        "y": 13,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        9,
+        11
+      ],
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17276422764227645
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          10,
+          11
+        ],
+        "pixels": [
+          29,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16178861788617888
+      }
+    },
+    {
+      "suite": "hp_es_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 44,
+        "y": 43,
+        "width": 3,
+        "height": 2,
+        "bar": "hp_es",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        44,
+        41
+      ],
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17276422764227645
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          45,
+          41
+        ],
+        "pixels": [
+          29,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16178861788617888
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 5,
+        "y": 17,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        5,
+        7
+      ],
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.18292682926829268
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          6,
+          7
+        ],
+        "pixels": [
+          34,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.18211382113821134
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 40,
+        "y": 47,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        40,
+        37
+      ],
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.18292682926829268
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          41,
+          37
+        ],
+        "pixels": [
+          34,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.18211382113821134
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 10,
+        "y": 26,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        10,
+        16
+      ],
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17357723577235779
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          11,
+          16
+        ],
+        "pixels": [
+          81,
+          40,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16585365853658535
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 45,
+        "y": 56,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        45,
+        46
+      ],
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17357723577235779
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          46,
+          46
+        ],
+        "pixels": [
+          81,
+          40,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16585365853658535
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 6,
+        "y": 16,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        6,
+        6
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17723577235772353
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          7,
+          6
+        ],
+        "pixels": [
+          81,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16829268292682925
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 41,
+        "y": 46,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        41,
+        36
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17723577235772353
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          42,
+          36
+        ],
+        "pixels": [
+          81,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16829268292682925
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 8,
+        "y": 18,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        8,
+        8
+      ],
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17601626016260158
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          9,
+          8
+        ],
+        "pixels": [
+          42,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.165040650406504
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 43,
+        "y": 48,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        43,
+        38
+      ],
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17601626016260158
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          44,
+          38
+        ],
+        "pixels": [
+          42,
+          0,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.165040650406504
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 8,
+        "y": 20,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        8,
+        10
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.16910569105691053
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          9,
+          10
+        ],
+        "pixels": [
+          81,
+          0,
+          44
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.15203252032520326
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 43,
+        "y": 50,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        43,
+        40
+      ],
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.16910569105691053
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          44,
+          40
+        ],
+        "pixels": [
+          81,
+          0,
+          44
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.15203252032520326
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        0,
+        0
+      ],
+      "mask": {
+        "x": 9,
+        "y": 21,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        9,
+        11
+      ],
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17276422764227645
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          10,
+          11
+        ],
+        "pixels": [
+          29,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16178861788617888
+      }
+    },
+    {
+      "suite": "mana_left_edge_sandy_block_6",
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        35,
+        30
+      ],
+      "mask": {
+        "x": 44,
+        "y": 51,
+        "width": 3,
+        "height": 2,
+        "bar": "mana",
+        "location": "left_side",
+        "shape": "block_6"
+      },
+      "expected_xy": [
+        44,
+        41
+      ],
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "old": {
+        "status": "rejected",
+        "detected": false,
+        "candidate_count": 2,
+        "xy": null,
+        "pixels": null,
+        "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        "score_margin": 0.17276422764227645
+      },
+      "mana_anchor": {
+        "status": "wrong_accept",
+        "detected": true,
+        "candidate_count": 2,
+        "xy": [
+          45,
+          41
+        ],
+        "pixels": [
+          29,
+          81,
+          81
+        ],
+        "message": "Координаты найдены по Mana; HP/ES подтверждена на расчётной позиции",
+        "score_margin": 0.16178861788617888
+      }
+    }
+  ]
+}

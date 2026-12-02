@@ -1,0 +1,182 @@
+{
+  "manifest_count": 6,
+  "case_count": 12480,
+  "manifest_cases": [
+    2080,
+    2080,
+    2080,
+    2080,
+    2080,
+    2080
+  ],
+  "category_counts": {
+    "measurement": 3160,
+    "both": 3440,
+    "geometry": 5880
+  },
+  "outcomes_by_category": {
+    "measurement": {
+      "rejected": 2628,
+      "correct": 523,
+      "wrong": 9
+    },
+    "both": {
+      "rejected": 3077,
+      "correct": 363
+    },
+    "geometry": {
+      "rejected": 4263,
+      "correct": 1617
+    }
+  },
+  "zone_hits": {
+    "resource_body": 6600,
+    "hp_fill_boundary": 680,
+    "es_fill_boundary": 1040,
+    "right_side": 2360,
+    "top_frame": 2040,
+    "top_corners": 3480,
+    "bottom_frame": 1980,
+    "bottom_corners": 3420,
+    "bottom_shadow": 900,
+    "left_side": 2280,
+    "mana_fill_boundary": 680
+  },
+  "wrong_value_cases": [
+    {
+      "manifest": "Снимок экрана 2026-12-01 125659",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "palette_confuser",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 131438",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "dark_brown_flat",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 131438",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "palette_confuser",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 132457",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "dark_brown_flat",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 132457",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "palette_confuser",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 145129",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "palette_confuser",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 165602",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "dark_brown_flat",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 165602",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "palette_confuser",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    },
+    {
+      "manifest": "Снимок экрана 2026-12-01 174340",
+      "case_id": "hp_es__hp_fill_boundary__line_5v",
+      "bar": "hp_es",
+      "shape": "line_5v",
+      "style": "palette_confuser",
+      "category": "measurement",
+      "zones": "hp_fill_boundary;resource_body",
+      "detected": true,
+      "outcome": "wrong",
+      "hp_error": 1,
+      "es_error": 0,
+      "mana_error": 0,
+      "mask_pixels": 5
+    }
+  ]
+}

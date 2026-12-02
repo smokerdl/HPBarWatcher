@@ -1,0 +1,205 @@
+{
+  "total": 9,
+  "passed": 9,
+  "failed": [],
+  "rows": [
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "detected": true,
+      "expected_pixels": [
+        35,
+        82,
+        82
+      ],
+      "actual_pixels": [
+        35,
+        82,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        5,
+        7
+      ],
+      "candidate_count": 3,
+      "margin": 0.1516260162601626,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "detected": true,
+      "expected_pixels": [
+        82,
+        41,
+        82
+      ],
+      "actual_pixels": [
+        82,
+        41,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        10,
+        16
+      ],
+      "candidate_count": 3,
+      "margin": 0.15243902439024387,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "detected": true,
+      "expected_pixels": [
+        82,
+        0,
+        82
+      ],
+      "actual_pixels": [
+        82,
+        0,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        6,
+        6
+      ],
+      "candidate_count": 3,
+      "margin": 0.15447154471544716,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "detected": true,
+      "expected_pixels": [
+        43,
+        0,
+        82
+      ],
+      "actual_pixels": [
+        43,
+        0,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        8,
+        8
+      ],
+      "candidate_count": 3,
+      "margin": 0.15447154471544716,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "detected": true,
+      "expected_pixels": [
+        82,
+        0,
+        45
+      ],
+      "actual_pixels": [
+        82,
+        0,
+        45
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        8,
+        10
+      ],
+      "candidate_count": 3,
+      "margin": 0.15528455284552845,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "detected": true,
+      "expected_pixels": [
+        30,
+        82,
+        82
+      ],
+      "actual_pixels": [
+        30,
+        82,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        9,
+        11
+      ],
+      "candidate_count": 3,
+      "margin": 0.15162601626016262,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "detected": true,
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "actual_pixels": [
+        82,
+        82,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        11,
+        11
+      ],
+      "candidate_count": 3,
+      "margin": 0.15162601626016262,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "detected": true,
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "actual_pixels": [
+        82,
+        82,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        10,
+        11
+      ],
+      "candidate_count": 3,
+      "margin": 0.15162601626016262,
+      "exact": true
+    },
+    {
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "detected": true,
+      "expected_pixels": [
+        82,
+        82,
+        82
+      ],
+      "actual_pixels": [
+        82,
+        82,
+        82
+      ],
+      "expected_xy": null,
+      "actual_xy": [
+        10,
+        9
+      ],
+      "candidate_count": 3,
+      "margin": 0.15162601626016262,
+      "exact": true
+    }
+  ]
+}

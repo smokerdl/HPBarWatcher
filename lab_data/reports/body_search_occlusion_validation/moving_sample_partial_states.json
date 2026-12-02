@@ -1,0 +1,198 @@
+{
+  "samples": [
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "baseline": [
+        5,
+        7,
+        35,
+        82,
+        82
+      ],
+      "cases": [
+        {
+          "insert": [
+            0,
+            0
+          ],
+          "expected_xy": [
+            5,
+            7
+          ],
+          "actual_xy": [
+            5,
+            7
+          ],
+          "expected_pixels": [
+            35,
+            82,
+            82
+          ],
+          "actual_pixels": [
+            35,
+            82,
+            82
+          ],
+          "detected": true,
+          "candidate_count": 3,
+          "margin": 0.1516260162601626,
+          "ok": true
+        },
+        {
+          "insert": [
+            35,
+            30
+          ],
+          "expected_xy": [
+            40,
+            37
+          ],
+          "actual_xy": [
+            40,
+            37
+          ],
+          "expected_pixels": [
+            35,
+            82,
+            82
+          ],
+          "actual_pixels": [
+            35,
+            82,
+            82
+          ],
+          "detected": true,
+          "candidate_count": 3,
+          "margin": 0.1516260162601626,
+          "ok": true
+        },
+        {
+          "insert": [
+            70,
+            55
+          ],
+          "expected_xy": [
+            75,
+            62
+          ],
+          "actual_xy": [
+            75,
+            62
+          ],
+          "expected_pixels": [
+            35,
+            82,
+            82
+          ],
+          "actual_pixels": [
+            35,
+            82,
+            82
+          ],
+          "detected": true,
+          "candidate_count": 3,
+          "margin": 0.1516260162601626,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "baseline": [
+        10,
+        16,
+        82,
+        41,
+        82
+      ],
+      "cases": [
+        {
+          "insert": [
+            0,
+            0
+          ],
+          "expected_xy": [
+            10,
+            16
+          ],
+          "actual_xy": [
+            10,
+            16
+          ],
+          "expected_pixels": [
+            82,
+            41,
+            82
+          ],
+          "actual_pixels": [
+            82,
+            41,
+            82
+          ],
+          "detected": true,
+          "candidate_count": 3,
+          "margin": 0.15243902439024387,
+          "ok": true
+        },
+        {
+          "insert": [
+            35,
+            30
+          ],
+          "expected_xy": [
+            45,
+            46
+          ],
+          "actual_xy": [
+            45,
+            46
+          ],
+          "expected_pixels": [
+            82,
+            41,
+            82
+          ],
+          "actual_pixels": [
+            82,
+            41,
+            82
+          ],
+          "detected": true,
+          "candidate_count": 3,
+          "margin": 0.15243902439024387,
+          "ok": true
+        },
+        {
+          "insert": [
+            70,
+            55
+          ],
+          "expected_xy": [
+            80,
+            71
+          ],
+          "actual_xy": [
+            80,
+            71
+          ],
+          "expected_pixels": [
+            82,
+            41,
+            82
+          ],
+          "actual_pixels": [
+            82,
+            41,
+            82
+          ],
+          "detected": true,
+          "candidate_count": 3,
+          "margin": 0.15243902439024387,
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "total_cases": 6,
+  "passed": 6
+}

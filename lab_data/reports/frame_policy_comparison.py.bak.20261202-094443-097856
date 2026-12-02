@@ -1,0 +1,60 @@
+from __future__ import annotations
+import csv, json, sys
+from collections import defaultdict
+from dataclasses import replace
+from pathlib import Path
+import numpy as np
+ROOT=Path(r"C:\Dev\HPBarWatcher")
+sys.path.insert(0,str(ROOT))
+from tools.hud_lab import detector as det, real_occlusion as ro, occlusion as occ
+OUT=ROOT/"lab_data"/"reports"/"frame_policy_comparison"
+OUT.mkdir(parents=True,exist_ok=True)
+CFG=det.DetectorConfig()
+ORIG=ro._evaluate_candidate
+SOURCES=sorted((ROOT/"lab_data"/"reference"/"original").glob("*.png"))
+STYLES=occ.OCCLUDER_STYLES
+
+def body_eval(rgb,x,y,cfg):
+ r=cfg.renderer; w=r.body_width; bx=x+r.body_x-r.side_left_x
+ hy=y+r.body_y-r.top_y; my=y+r.mana_y_offset+r.body_y-r.top_y
+ hp=rgb[hy:hy+r.body_height,bx:bx+w,:]
+ mana=rgb[my:my+r.body_height,bx:bx+w,:]
+ if hp.shape!=(r.body_height,w,3) or mana.shape!=(r.body_height,w,3): return None
+ hpx,espx,he,_,hm=det._fit_hp_es_body(hp,r)
+ mpx,me,_,mm=det._fit_mana_body(mana,r)
+ hr=[det._fit_hp_es_row(hp[j],j,r) for j in range(r.body_height)]
+ mr=[det._fit_mana_row(mana[j],j,r) for j in range(r.body_height)]
+ if len(set(hr))!=1 or len(set(mr))!=1 or hr[0]!=(hpx,espx) or mr[0]!=mpx: return None
+ hd=np.abs(hp.astype(np.int16,copy=False)-he); md=np.abs(mana.astype(np.int16,copy=False)-me)
+ mean=float((hd.sum()+md.sum())/(hd.size+md.size)); mx=int(max(hm,mm))
+ if mx>cfg.max_channel_delta or mean>cfg.max_mean_absolute_error: return None
+ return det._Candidate(x,y,hpx,espx,mpx,mean,mx)
+
+def fresh():
+ return {"cases":0,"detected":0,"rejected":0,"wrong":0,
+ "accepted_no_body_overlap":0,"accepted_body_overlap":0,
+ "accepted_body_overlap_wrong":0,"accepted_body_overlap_correct":0,
+ "max_abs_resource_error":0}
+stats={"current":fresh(),"body_only":fresh()}
+per_source=defaultdict(lambda:{"current":fresh(),"body_only":fresh()})
+by_zone=defaultdict(lambda:{"current":fresh(),"body_only":fresh()})
+diff={"body_only_accepts_current_rejects":0,"current_accepts_body_only_rejects":0}
+csv_path=OUT/"cases.csv"; total=0
+
+with csv_path.open("w",newline="",encoding="utf-8-sig") as f:
+ fields=["source","case_id","bar","location","shape","body_overlap_pixels",
+ "style","current_detected","body_only_detected","hp_error","es_error","mana_error"]
+ wr=csv.DictWriter(f,fieldnames=fields); wr.writeheader()
+ for src in SOURCES:
+  image,info=ro.decode_png(src); rgb=image[:,:,:3]
+  base=det.detect_hud(rgb,CFG)
+  if not base.detected or any(v is None for v in (base.x,base.y,base.hp_pixels,base.es_pixels,base.mana_pixels)):
+   raise RuntimeError(f"baseline failed {src.name}: {base.message}")
+  r=CFG.renderer; off=(base.x-r.side_left_x,base.y-r.top_y)
+  cases=[replace(c,x=c.x+off[0],y=c.y+off[1]) for c in occ.build_occlusion_cases(
+   base.hp_pixels/r.body_width*100,base.es_pixels/r.body_width*100,
+   base.mana_pixels/r.body_width*100,r)]
+  truth={"hp_pixels":base.hp_pixels,"es_pixels":base.es_pixels,"mana_pixels":base.mana_pixels}
+  for case in cases:
+   for style in STYLES:
+    damaged=occ.apply_occlusion(rgb,case,style

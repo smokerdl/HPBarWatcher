@@ -1,0 +1,243 @@
+{
+  "base": [
+    6,
+    6,
+    82,
+    0,
+    82
+  ],
+  "mask": [
+    6,
+    8,
+    3,
+    2
+  ],
+  "masked": {
+    "detected": true,
+    "candidate": [
+      7,
+      6,
+      81,
+      0,
+      81
+    ],
+    "message": "Положение HUD подтверждено независимыми телами HP/ES и Mana"
+  },
+  "scores": [
+    {
+      "dx": -2,
+      "hp_rows": [
+        [
+          82,
+          0
+        ],
+        [
+          82,
+          2
+        ],
+        [
+          82,
+          2
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          82,
+          0
+        ]
+      ],
+      "mana_rows": [
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "hp_uniform": false,
+      "mana_uniform": true,
+      "hp_fit": [
+        82,
+        0
+      ],
+      "mana_fit": 82,
+      "hp_mae": 1.1122,
+      "mana_mae": 0.83577,
+      "hp_max": 151,
+      "mana_max": 154
+    },
+    {
+      "dx": -1,
+      "hp_rows": [
+        [
+          82,
+          0
+        ],
+        [
+          82,
+          1
+        ],
+        [
+          82,
+          1
+        ],
+        [
+          82,
+          0
+        ],
+        [
+          82,
+          0
+        ]
+      ],
+      "mana_rows": [
+        82,
+        82,
+        82,
+        82,
+        82
+      ],
+      "hp_uniform": false,
+      "mana_uniform": true,
+      "hp_fit": [
+        82,
+        0
+      ],
+      "mana_fit": 82,
+      "hp_mae": 0.54634,
+      "mana_mae": 0.19675,
+      "hp_max": 147,
+      "mana_max": 4
+    },
+    {
+      "dx": 0,
+      "hp_rows": [
+        [
+          81,
+          0
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          81,
+          0
+        ],
+        [
+          81,
+          0
+        ]
+      ],
+      "mana_rows": [
+        81,
+        81,
+        81,
+        81,
+        81
+      ],
+      "hp_uniform": true,
+      "mana_uniform": true,
+      "hp_fit": [
+        81,
+        0
+      ],
+      "mana_fit": 81,
+      "hp_mae": 0.37398,
+      "mana_mae": 0.33902,
+      "hp_max": 23,
+      "mana_max": 22
+    },
+    {
+      "dx": 1,
+      "hp_rows": [
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ],
+        [
+          80,
+          0
+        ]
+      ],
+      "mana_rows": [
+        80,
+        80,
+        80,
+        80,
+        80
+      ],
+      "hp_uniform": true,
+      "mana_uniform": true,
+      "hp_fit": [
+        80,
+        0
+      ],
+      "mana_fit": 80,
+      "hp_mae": 0.56016,
+      "mana_mae": 0.50732,
+      "hp_max": 35,
+      "mana_max": 33
+    },
+    {
+      "dx": 2,
+      "hp_rows": [
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ],
+        [
+          79,
+          0
+        ]
+      ],
+      "mana_rows": [
+        79,
+        79,
+        79,
+        79,
+        79
+      ],
+      "hp_uniform": true,
+      "mana_uniform": true,
+      "hp_fit": [
+        79,
+        0
+      ],
+      "mana_fit": 79,
+      "hp_mae": 1.83821,
+      "mana_mae": 1.46179,
+      "hp_max": 188,
+      "mana_max": 113
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "case": {
+    "xy": [
+      8,
+      10
+    ],
+    "wh": [
+      3,
+      2
+    ],
+    "body_overlap": 2
+  },
+  "result": {
+    "detected": true,
+    "message": "Лучшая пара тел HP/ES + Mana однозначно подтверждена",
+    "candidate_count": 1,
+    "candidate_xy": [
+      9,
+      8
+    ],
+    "pixels": [
+      34,
+      82,
+      82
+    ],
+    "mean": 0.18292682926829268,
+    "max": 15,
+    "margin": null
+  },
+  "report_path": "synthetic left-edge ambiguity"
+}

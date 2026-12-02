@@ -1,0 +1,51 @@
+[
+  {
+    "stamp": "131438",
+    "mask": [
+      93,
+      17,
+      1,
+      5
+    ],
+    "before": 82,
+    "after": 81,
+    "accepted": true
+  },
+  {
+    "stamp": "132457",
+    "mask": [
+      89,
+      7,
+      1,
+      5
+    ],
+    "before": 82,
+    "after": 81,
+    "accepted": true
+  },
+  {
+    "stamp": "165602",
+    "mask": [
+      91,
+      11,
+      1,
+      5
+    ],
+    "before": 82,
+    "after": 81,
+    "accepted": true
+  },
+  {
+    "stamp": "131438",
+    "mask": [
+      89,
+      19,
+      5,
+      1
+    ],
+    "before": 82,
+    "after": null,
+    "accepted": false,
+    "message": "\u041f\u043e\u043b\u043d\u0430\u044f \u0433\u0435\u043e\u043c\u0435\u0442\u0440\u0438\u044f HP/ES + Mana \u043d\u0435 \u043f\u0440\u043e\u0448\u043b\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443"
+  }
+]

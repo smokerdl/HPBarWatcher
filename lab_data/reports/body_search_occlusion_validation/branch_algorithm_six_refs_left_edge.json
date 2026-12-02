@@ -1,0 +1,272 @@
+{
+  "total_rows": 12,
+  "occlusion_cases": 12,
+  "correctly_rejected": 12,
+  "not_rejected": [],
+  "rows": [
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        0,
+        0
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        5,
+        7
+      ],
+      "normal_xy": [
+        5,
+        7
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "insert": [
+        35,
+        30
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        40,
+        37
+      ],
+      "normal_xy": [
+        40,
+        37
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        0,
+        0
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        10,
+        16
+      ],
+      "normal_xy": [
+        10,
+        16
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "insert": [
+        35,
+        30
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        45,
+        46
+      ],
+      "normal_xy": [
+        45,
+        46
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        0,
+        0
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        6,
+        6
+      ],
+      "normal_xy": [
+        6,
+        6
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "insert": [
+        35,
+        30
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        41,
+        36
+      ],
+      "normal_xy": [
+        41,
+        36
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        0,
+        0
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        8,
+        8
+      ],
+      "normal_xy": [
+        8,
+        8
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "insert": [
+        35,
+        30
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        43,
+        38
+      ],
+      "normal_xy": [
+        43,
+        38
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        0,
+        0
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        8,
+        10
+      ],
+      "normal_xy": [
+        8,
+        10
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "insert": [
+        35,
+        30
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        43,
+        40
+      ],
+      "normal_xy": [
+        43,
+        40
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        0,
+        0
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        9,
+        11
+      ],
+      "normal_xy": [
+        9,
+        11
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "insert": [
+        35,
+        30
+      ],
+      "normal_detected": true,
+      "expected_xy": [
+        44,
+        41
+      ],
+      "normal_xy": [
+        44,
+        41
+      ],
+      "masked_detected": false,
+      "masked_candidate_count": 2,
+      "masked_xy": null,
+      "masked_pixels": null,
+      "rejected": true,
+      "message": "HP/ES и Mana предпочитают разные координаты — кадр отклонён"
+    }
+  ]
+}

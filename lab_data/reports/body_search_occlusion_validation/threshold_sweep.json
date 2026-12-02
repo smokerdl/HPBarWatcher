@@ -1,0 +1,1745 @@
+{
+  "baseline": [
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "ok": true,
+      "pixels": [
+        35,
+        82,
+        82
+      ],
+      "pos": [
+        5,
+        7
+      ],
+      "max": 5
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "ok": true,
+      "pixels": [
+        82,
+        41,
+        82
+      ],
+      "pos": [
+        10,
+        16
+      ],
+      "max": 4
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "ok": true,
+      "pixels": [
+        82,
+        0,
+        82
+      ],
+      "pos": [
+        6,
+        6
+      ],
+      "max": 4
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "ok": true,
+      "pixels": [
+        43,
+        0,
+        82
+      ],
+      "pos": [
+        8,
+        8
+      ],
+      "max": 14
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "ok": true,
+      "pixels": [
+        82,
+        0,
+        45
+      ],
+      "pos": [
+        8,
+        10
+      ],
+      "max": 13
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "ok": true,
+      "pixels": [
+        30,
+        82,
+        82
+      ],
+      "pos": [
+        9,
+        11
+      ],
+      "max": 5
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        11,
+        11
+      ],
+      "max": 4
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        10,
+        11
+      ],
+      "max": 4
+    },
+    {
+      "limit": 36,
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        10,
+        9
+      ],
+      "max": 4
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "ok": true,
+      "pixels": [
+        35,
+        82,
+        82
+      ],
+      "pos": [
+        5,
+        7
+      ],
+      "max": 5
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "ok": true,
+      "pixels": [
+        82,
+        41,
+        82
+      ],
+      "pos": [
+        10,
+        16
+      ],
+      "max": 4
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "ok": true,
+      "pixels": [
+        82,
+        0,
+        82
+      ],
+      "pos": [
+        6,
+        6
+      ],
+      "max": 4
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "ok": true,
+      "pixels": [
+        43,
+        0,
+        82
+      ],
+      "pos": [
+        8,
+        8
+      ],
+      "max": 14
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "ok": true,
+      "pixels": [
+        82,
+        0,
+        45
+      ],
+      "pos": [
+        8,
+        10
+      ],
+      "max": 13
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "ok": true,
+      "pixels": [
+        30,
+        82,
+        82
+      ],
+      "pos": [
+        9,
+        11
+      ],
+      "max": 5
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        11,
+        11
+      ],
+      "max": 4
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        10,
+        11
+      ],
+      "max": 4
+    },
+    {
+      "limit": 16,
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        10,
+        9
+      ],
+      "max": 4
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "ok": true,
+      "pixels": [
+        35,
+        82,
+        82
+      ],
+      "pos": [
+        5,
+        7
+      ],
+      "max": 5
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "ok": true,
+      "pixels": [
+        82,
+        41,
+        82
+      ],
+      "pos": [
+        10,
+        16
+      ],
+      "max": 4
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "ok": true,
+      "pixels": [
+        82,
+        0,
+        82
+      ],
+      "pos": [
+        6,
+        6
+      ],
+      "max": 4
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "ok": true,
+      "pixels": [
+        43,
+        0,
+        82
+      ],
+      "pos": [
+        8,
+        8
+      ],
+      "max": 14
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "ok": true,
+      "pixels": [
+        82,
+        0,
+        45
+      ],
+      "pos": [
+        8,
+        10
+      ],
+      "max": 13
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "ok": true,
+      "pixels": [
+        30,
+        82,
+        82
+      ],
+      "pos": [
+        9,
+        11
+      ],
+      "max": 5
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-02 075230.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        11,
+        11
+      ],
+      "max": 4
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-02 075329.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        10,
+        11
+      ],
+      "max": 4
+    },
+    {
+      "limit": 14,
+      "file": "Снимок экрана 2026-12-02 075559.png",
+      "ok": true,
+      "pixels": [
+        82,
+        82,
+        82
+      ],
+      "pos": [
+        10,
+        9
+      ],
+      "max": 4
+    }
+  ],
+  "checks": [
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          36,
+          82,
+          82
+        ],
+        "mean": 0.21423,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          36,
+          82,
+          82
+        ],
+        "mean": 0.21423,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          5,
+          7
+        ],
+        "pixels": [
+          36,
+          82,
+          82
+        ],
+        "max": 5,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "hp_es__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "mean": 0.21138,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "mean": 0.21138,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          5,
+          7
+        ],
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "max": 5,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "mana__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "mean": 0.21382,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "mean": 0.21382,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          10,
+          16
+        ],
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "hp_es__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "mean": 0.21179,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "mean": 0.21179,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          10,
+          16
+        ],
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "mana__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "mean": 0.20041,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "mean": 0.20041,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          6,
+          6
+        ],
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "hp_es__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "mean": 0.19837,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "mean": 0.19837,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          6,
+          6
+        ],
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "mana__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          44,
+          0,
+          82
+        ],
+        "mean": 0.21057,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          44,
+          0,
+          82
+        ],
+        "mean": 0.21057,
+        "max": 14
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          8
+        ],
+        "pixels": [
+          44,
+          0,
+          82
+        ],
+        "max": 14,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "case": "hp_es__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "mean": 0.20691,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "mean": 0.20691,
+        "max": 14
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          8
+        ],
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "max": 14,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "case": "mana__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "mean": 0.21138,
+        "max": 13
+      },
+      "16": {
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "mean": 0.21138,
+        "max": 13
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          10
+        ],
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "max": 13,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "case": "hp_es__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          0,
+          46
+        ],
+        "mean": 0.21301,
+        "max": 13
+      },
+      "16": {
+        "pixels": [
+          82,
+          0,
+          46
+        ],
+        "mean": 0.21301,
+        "max": 13
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          10
+        ],
+        "pixels": [
+          82,
+          0,
+          46
+        ],
+        "max": 13,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "case": "mana__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          31,
+          82,
+          82
+        ],
+        "mean": 0.21545,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          31,
+          82,
+          82
+        ],
+        "mean": 0.21545,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          9,
+          11
+        ],
+        "pixels": [
+          31,
+          82,
+          82
+        ],
+        "max": 5,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "hp_es__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "mean": 0.21341,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "mean": 0.21341,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          9,
+          11
+        ],
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "max": 5,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "mana__left_side__block_6",
+      "style": "dark_brown_flat",
+      "overlap": 2,
+      "36": null,
+      "16": null,
+      "full16": {
+        "detected": false,
+        "position": null,
+        "pixels": null,
+        "max": null,
+        "margin": null
+      }
+    }
+  ],
+  "wrong": [
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          36,
+          82,
+          82
+        ],
+        "mean": 0.21423,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          36,
+          82,
+          82
+        ],
+        "mean": 0.21423,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          5,
+          7
+        ],
+        "pixels": [
+          36,
+          82,
+          82
+        ],
+        "max": 5,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "hp_es__es_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          35,
+          81,
+          82
+        ],
+        "mean": 0.24756,
+        "max": 15
+      },
+      "16": {
+        "pixels": [
+          35,
+          81,
+          82
+        ],
+        "mean": 0.24756,
+        "max": 15
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "mean": 0.25122,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "mean": 0.25122,
+        "max": 14
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 125659.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "mean": 0.21138,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "mean": 0.21138,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          5,
+          7
+        ],
+        "pixels": [
+          35,
+          82,
+          81
+        ],
+        "max": 5,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "mean": 0.25976,
+        "max": 15
+      },
+      "16": {
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "mean": 0.25976,
+        "max": 15
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "mean": 0.21382,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "mean": 0.21382,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          10,
+          16
+        ],
+        "pixels": [
+          81,
+          41,
+          82
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "mean": 0.25163,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "mean": 0.25163,
+        "max": 14
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 131438.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "mean": 0.21179,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "mean": 0.21179,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          10,
+          16
+        ],
+        "pixels": [
+          82,
+          41,
+          81
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "mean": 0.24634,
+        "max": 15
+      },
+      "16": {
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "mean": 0.24634,
+        "max": 15
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "mean": 0.20041,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "mean": 0.20041,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          6,
+          6
+        ],
+        "pixels": [
+          81,
+          0,
+          82
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "mean": 0.23821,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "mean": 0.23821,
+        "max": 14
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 132457.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "mean": 0.19837,
+        "max": 4
+      },
+      "16": {
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "mean": 0.19837,
+        "max": 4
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          6,
+          6
+        ],
+        "pixels": [
+          82,
+          0,
+          81
+        ],
+        "max": 4,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          44,
+          0,
+          82
+        ],
+        "mean": 0.21057,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          44,
+          0,
+          82
+        ],
+        "mean": 0.21057,
+        "max": 14
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          8
+        ],
+        "pixels": [
+          44,
+          0,
+          82
+        ],
+        "max": 14,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "mean": 0.24675,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "mean": 0.24675,
+        "max": 14
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 145129.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "mean": 0.20691,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "mean": 0.20691,
+        "max": 14
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          8
+        ],
+        "pixels": [
+          43,
+          0,
+          81
+        ],
+        "max": 14,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "mean": 0.25732,
+        "max": 15
+      },
+      "16": {
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "mean": 0.25732,
+        "max": 15
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "mean": 0.21138,
+        "max": 13
+      },
+      "16": {
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "mean": 0.21138,
+        "max": 13
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          10
+        ],
+        "pixels": [
+          81,
+          0,
+          45
+        ],
+        "max": 13,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 165602.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          82,
+          0,
+          46
+        ],
+        "mean": 0.21301,
+        "max": 13
+      },
+      "16": {
+        "pixels": [
+          82,
+          0,
+          46
+        ],
+        "mean": 0.21301,
+        "max": 13
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          8,
+          10
+        ],
+        "pixels": [
+          82,
+          0,
+          46
+        ],
+        "max": 13,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "hp_es__hp_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          31,
+          82,
+          82
+        ],
+        "mean": 0.21545,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          31,
+          82,
+          82
+        ],
+        "mean": 0.21545,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          9,
+          11
+        ],
+        "pixels": [
+          31,
+          82,
+          82
+        ],
+        "max": 5,
+        "margin": null
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "hp_es__es_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          30,
+          81,
+          82
+        ],
+        "mean": 0.24959,
+        "max": 15
+      },
+      "16": {
+        "pixels": [
+          30,
+          81,
+          82
+        ],
+        "mean": 0.24959,
+        "max": 15
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "dark_brown_flat",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "mean": 0.25325,
+        "max": 14
+      },
+      "16": {
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "mean": 0.25325,
+        "max": 14
+      }
+    },
+    {
+      "file": "Снимок экрана 2026-12-01 174340.png",
+      "case": "mana__mana_fill_boundary__line_5v",
+      "style": "palette_confuser",
+      "overlap": 5,
+      "36": {
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "mean": 0.21341,
+        "max": 5
+      },
+      "16": {
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "mean": 0.21341,
+        "max": 5
+      },
+      "full16": {
+        "detected": true,
+        "position": [
+          9,
+          11
+        ],
+        "pixels": [
+          30,
+          82,
+          81
+        ],
+        "max": 5,
+        "margin": null
+      }
+    }
+  ]
+}

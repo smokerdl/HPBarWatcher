@@ -1,0 +1,925 @@
+{
+  "experiment": "frame_color_policy_comparison",
+  "sources": [
+    "Снимок экрана 2026-12-01 125659.png",
+    "Снимок экрана 2026-12-01 131438.png",
+    "Снимок экрана 2026-12-01 132457.png",
+    "Снимок экрана 2026-12-01 145129.png",
+    "Снимок экрана 2026-12-01 165602.png",
+    "Снимок экрана 2026-12-01 174340.png",
+    "Снимок экрана 2026-12-02 075230.png",
+    "Снимок экрана 2026-12-02 075329.png",
+    "Снимок экрана 2026-12-02 075559.png"
+  ],
+  "source_count": 9,
+  "styles": [
+    "magenta",
+    "sandy_flat",
+    "dark_brown_flat",
+    "charcoal_flat",
+    "hp_green_flat",
+    "mana_blue_flat",
+    "sandy_texture",
+    "muted_texture",
+    "soft_tint",
+    "palette_confuser"
+  ],
+  "total_cases": 18720,
+  "variants": {
+    "current": {
+      "cases": 18720,
+      "detected": 1307,
+      "rejected": 17413,
+      "wrong": 7,
+      "accepted_no_body_overlap": 794,
+      "accepted_body_overlap": 513,
+      "accepted_body_overlap_wrong": 0,
+      "accepted_body_overlap_correct": 0,
+      "max_abs_resource_error": 1
+    },
+    "body_only": {
+      "cases": 18720,
+      "detected": 10358,
+      "rejected": 8362,
+      "wrong": 46,
+      "accepted_no_body_overlap": 8787,
+      "accepted_body_overlap": 1571,
+      "accepted_body_overlap_wrong": 46,
+      "accepted_body_overlap_correct": 1525,
+      "max_abs_resource_error": 1
+    }
+  },
+  "comparisons": {
+    "body_only_accepts_current_rejects": 9061,
+    "current_accepts_body_only_rejects": 10
+  },
+  "per_source": {
+    "Снимок экрана 2026-12-01 125659.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 0,
+        "rejected": 2080,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1174,
+        "rejected": 906,
+        "wrong": 5,
+        "accepted_no_body_overlap": 978,
+        "accepted_body_overlap": 196,
+        "accepted_body_overlap_wrong": 5,
+        "accepted_body_overlap_correct": 191,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": false,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-01 131438.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 1,
+        "rejected": 2079,
+        "wrong": 0,
+        "accepted_no_body_overlap": 1,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1146,
+        "rejected": 934,
+        "wrong": 5,
+        "accepted_no_body_overlap": 978,
+        "accepted_body_overlap": 168,
+        "accepted_body_overlap_wrong": 5,
+        "accepted_body_overlap_correct": 163,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": false,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-01 132457.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 0,
+        "rejected": 2080,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1157,
+        "rejected": 923,
+        "wrong": 4,
+        "accepted_no_body_overlap": 974,
+        "accepted_body_overlap": 183,
+        "accepted_body_overlap_wrong": 4,
+        "accepted_body_overlap_correct": 179,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": false,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-01 145129.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 341,
+        "rejected": 1739,
+        "wrong": 1,
+        "accepted_no_body_overlap": 203,
+        "accepted_body_overlap": 138,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 1
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1148,
+        "rejected": 932,
+        "wrong": 3,
+        "accepted_no_body_overlap": 971,
+        "accepted_body_overlap": 177,
+        "accepted_body_overlap_wrong": 3,
+        "accepted_body_overlap_correct": 174,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": true,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-01 165602.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 1,
+        "rejected": 2079,
+        "wrong": 0,
+        "accepted_no_body_overlap": 1,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1155,
+        "rejected": 925,
+        "wrong": 3,
+        "accepted_no_body_overlap": 974,
+        "accepted_body_overlap": 181,
+        "accepted_body_overlap_wrong": 3,
+        "accepted_body_overlap_correct": 178,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": false,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-01 174340.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 0,
+        "rejected": 2080,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1176,
+        "rejected": 904,
+        "wrong": 5,
+        "accepted_no_body_overlap": 978,
+        "accepted_body_overlap": 198,
+        "accepted_body_overlap_wrong": 5,
+        "accepted_body_overlap_correct": 193,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": false,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-02 075230.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 321,
+        "rejected": 1759,
+        "wrong": 2,
+        "accepted_no_body_overlap": 196,
+        "accepted_body_overlap": 125,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 1
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1134,
+        "rejected": 946,
+        "wrong": 7,
+        "accepted_no_body_overlap": 978,
+        "accepted_body_overlap": 156,
+        "accepted_body_overlap_wrong": 7,
+        "accepted_body_overlap_correct": 149,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": true,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-02 075329.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 321,
+        "rejected": 1759,
+        "wrong": 2,
+        "accepted_no_body_overlap": 196,
+        "accepted_body_overlap": 125,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 1
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1134,
+        "rejected": 946,
+        "wrong": 7,
+        "accepted_no_body_overlap": 978,
+        "accepted_body_overlap": 156,
+        "accepted_body_overlap_wrong": 7,
+        "accepted_body_overlap_correct": 149,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": true,
+      "baseline_body_only_valid": true
+    },
+    "Снимок экрана 2026-12-02 075559.png": {
+      "current": {
+        "cases": 2080,
+        "detected": 322,
+        "rejected": 1758,
+        "wrong": 2,
+        "accepted_no_body_overlap": 197,
+        "accepted_body_overlap": 125,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 1
+      },
+      "body_only": {
+        "cases": 2080,
+        "detected": 1134,
+        "rejected": 946,
+        "wrong": 7,
+        "accepted_no_body_overlap": 978,
+        "accepted_body_overlap": 156,
+        "accepted_body_overlap_wrong": 7,
+        "accepted_body_overlap_correct": 149,
+        "max_abs_resource_error": 1
+      },
+      "baseline_current_valid": true,
+      "baseline_body_only_valid": true
+    }
+  },
+  "by_zone": {
+    "hp_es/body_interior": {
+      "current": {
+        "cases": 720,
+        "detected": 38,
+        "rejected": 682,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 38,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 125,
+        "rejected": 595,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 125,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 125,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/hp_fill_boundary": {
+      "current": {
+        "cases": 720,
+        "detected": 34,
+        "rejected": 686,
+        "wrong": 4,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 34,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 1
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 116,
+        "rejected": 604,
+        "wrong": 15,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 116,
+        "accepted_body_overlap_wrong": 15,
+        "accepted_body_overlap_correct": 101,
+        "max_abs_resource_error": 1
+      }
+    },
+    "hp_es/es_fill_boundary": {
+      "current": {
+        "cases": 720,
+        "detected": 32,
+        "rejected": 688,
+        "wrong": 3,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 32,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 1
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 122,
+        "rejected": 598,
+        "wrong": 8,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 122,
+        "accepted_body_overlap_wrong": 8,
+        "accepted_body_overlap_correct": 114,
+        "max_abs_resource_error": 1
+      }
+    },
+    "hp_es/body_top_row": {
+      "current": {
+        "cases": 720,
+        "detected": 43,
+        "rejected": 677,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 43,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 128,
+        "rejected": 592,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 128,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 128,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/body_bottom_row": {
+      "current": {
+        "cases": 720,
+        "detected": 41,
+        "rejected": 679,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 41,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 86,
+        "rejected": 634,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 86,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 86,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/top_frame": {
+      "current": {
+        "cases": 720,
+        "detected": 40,
+        "rejected": 680,
+        "wrong": 0,
+        "accepted_no_body_overlap": 20,
+        "accepted_body_overlap": 20,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 348,
+        "rejected": 372,
+        "wrong": 0,
+        "accepted_no_body_overlap": 270,
+        "accepted_body_overlap": 78,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 78,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/bottom_frame": {
+      "current": {
+        "cases": 720,
+        "detected": 83,
+        "rejected": 637,
+        "wrong": 0,
+        "accepted_no_body_overlap": 54,
+        "accepted_body_overlap": 29,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 330,
+        "rejected": 390,
+        "wrong": 0,
+        "accepted_no_body_overlap": 270,
+        "accepted_body_overlap": 60,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 60,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/left_side": {
+      "current": {
+        "cases": 720,
+        "detected": 80,
+        "rejected": 640,
+        "wrong": 0,
+        "accepted_no_body_overlap": 72,
+        "accepted_body_overlap": 8,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 564,
+        "rejected": 156,
+        "wrong": 0,
+        "accepted_no_body_overlap": 540,
+        "accepted_body_overlap": 24,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 24,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/right_side": {
+      "current": {
+        "cases": 720,
+        "detected": 82,
+        "rejected": 638,
+        "wrong": 0,
+        "accepted_no_body_overlap": 72,
+        "accepted_body_overlap": 10,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 574,
+        "rejected": 146,
+        "wrong": 0,
+        "accepted_no_body_overlap": 540,
+        "accepted_body_overlap": 34,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 34,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/top_left_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 82,
+        "rejected": 638,
+        "wrong": 0,
+        "accepted_no_body_overlap": 78,
+        "accepted_body_overlap": 4,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 614,
+        "rejected": 106,
+        "wrong": 6,
+        "accepted_no_body_overlap": 597,
+        "accepted_body_overlap": 17,
+        "accepted_body_overlap_wrong": 6,
+        "accepted_body_overlap_correct": 11,
+        "max_abs_resource_error": 1
+      }
+    },
+    "hp_es/top_right_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 80,
+        "rejected": 640,
+        "wrong": 0,
+        "accepted_no_body_overlap": 78,
+        "accepted_body_overlap": 2,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 642,
+        "rejected": 78,
+        "wrong": 0,
+        "accepted_no_body_overlap": 630,
+        "accepted_body_overlap": 12,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 12,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/bottom_left_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 0,
+        "rejected": 720,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 645,
+        "rejected": 75,
+        "wrong": 0,
+        "accepted_no_body_overlap": 630,
+        "accepted_body_overlap": 15,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 15,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/bottom_right_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 0,
+        "rejected": 720,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 639,
+        "rejected": 81,
+        "wrong": 0,
+        "accepted_no_body_overlap": 630,
+        "accepted_body_overlap": 9,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 9,
+        "max_abs_resource_error": 0
+      }
+    },
+    "hp_es/bottom_shadow": {
+      "current": {
+        "cases": 720,
+        "detected": 80,
+        "rejected": 640,
+        "wrong": 0,
+        "accepted_no_body_overlap": 72,
+        "accepted_body_overlap": 8,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 558,
+        "rejected": 162,
+        "wrong": 0,
+        "accepted_no_body_overlap": 540,
+        "accepted_body_overlap": 18,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 18,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/body_interior": {
+      "current": {
+        "cases": 720,
+        "detected": 56,
+        "rejected": 664,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 56,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 126,
+        "rejected": 594,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 126,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 126,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/mana_fill_boundary": {
+      "current": {
+        "cases": 720,
+        "detected": 48,
+        "rejected": 672,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 48,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 141,
+        "rejected": 579,
+        "wrong": 17,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 141,
+        "accepted_body_overlap_wrong": 17,
+        "accepted_body_overlap_correct": 124,
+        "max_abs_resource_error": 1
+      }
+    },
+    "mana/body_top_row": {
+      "current": {
+        "cases": 720,
+        "detected": 44,
+        "rejected": 676,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 44,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 135,
+        "rejected": 585,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 135,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 135,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/body_bottom_row": {
+      "current": {
+        "cases": 720,
+        "detected": 32,
+        "rejected": 688,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 32,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 72,
+        "rejected": 648,
+        "wrong": 0,
+        "accepted_no_body_overlap": 0,
+        "accepted_body_overlap": 72,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 72,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/top_frame": {
+      "current": {
+        "cases": 720,
+        "detected": 32,
+        "rejected": 688,
+        "wrong": 0,
+        "accepted_no_body_overlap": 12,
+        "accepted_body_overlap": 20,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 351,
+        "rejected": 369,
+        "wrong": 0,
+        "accepted_no_body_overlap": 270,
+        "accepted_body_overlap": 81,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 81,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/bottom_frame": {
+      "current": {
+        "cases": 720,
+        "detected": 56,
+        "rejected": 664,
+        "wrong": 0,
+        "accepted_no_body_overlap": 36,
+        "accepted_body_overlap": 20,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 315,
+        "rejected": 405,
+        "wrong": 0,
+        "accepted_no_body_overlap": 270,
+        "accepted_body_overlap": 45,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 45,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/left_side": {
+      "current": {
+        "cases": 720,
+        "detected": 80,
+        "rejected": 640,
+        "wrong": 0,
+        "accepted_no_body_overlap": 72,
+        "accepted_body_overlap": 8,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 576,
+        "rejected": 144,
+        "wrong": 0,
+        "accepted_no_body_overlap": 540,
+        "accepted_body_overlap": 36,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 36,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/right_side": {
+      "current": {
+        "cases": 720,
+        "detected": 80,
+        "rejected": 640,
+        "wrong": 0,
+        "accepted_no_body_overlap": 72,
+        "accepted_body_overlap": 8,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 576,
+        "rejected": 144,
+        "wrong": 0,
+        "accepted_no_body_overlap": 540,
+        "accepted_body_overlap": 36,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 36,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/top_left_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 80,
+        "rejected": 640,
+        "wrong": 0,
+        "accepted_no_body_overlap": 76,
+        "accepted_body_overlap": 4,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 648,
+        "rejected": 72,
+        "wrong": 0,
+        "accepted_no_body_overlap": 630,
+        "accepted_body_overlap": 18,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 18,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/top_right_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 80,
+        "rejected": 640,
+        "wrong": 0,
+        "accepted_no_body_overlap": 76,
+        "accepted_body_overlap": 4,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 648,
+        "rejected": 72,
+        "wrong": 0,
+        "accepted_no_body_overlap": 630,
+        "accepted_body_overlap": 18,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 18,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/bottom_left_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 1,
+        "rejected": 719,
+        "wrong": 0,
+        "accepted_no_body_overlap": 1,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 639,
+        "rejected": 81,
+        "wrong": 0,
+        "accepted_no_body_overlap": 630,
+        "accepted_body_overlap": 9,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 9,
+        "max_abs_resource_error": 0
+      }
+    },
+    "mana/bottom_right_corner": {
+      "current": {
+        "cases": 720,
+        "detected": 3,
+        "rejected": 717,
+        "wrong": 0,
+        "accepted_no_body_overlap": 3,
+        "accepted_body_overlap": 0,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 0,
+        "max_abs_resource_error": 0
+      },
+      "body_only": {
+        "cases": 720,
+        "detected": 640,
+        "rejected": 80,
+        "wrong": 0,
+        "accepted_no_body_overlap": 630,
+        "accepted_body_overlap": 10,
+        "accepted_body_overlap_wrong": 0,
+        "accepted_body_overlap_correct": 10,
+        "max_abs_resource_error": 0
+      }
+    }
+  },
+  "notes": [
+    "Current is the saved detector unchanged.",
+    "Body-only checks HP/ES and Mana body palettes, fixed dimensions, and identical fill extents across all five rows.",
+    "Body-only does not compare frame, rails, corners or shadow colors.",
+    "Each mask is evaluated from the known original HUD position. Nearby candidate search still uses the existing top-left anchor; full anchor-free scene search is not tested.",
+    "Resource errors are relative to the baseline pixel counts from each original image."
+  ]
+}

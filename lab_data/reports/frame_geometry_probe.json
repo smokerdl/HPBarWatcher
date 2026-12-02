@@ -1,0 +1,503 @@
+{
+  "method": "directional edge orientation; no RGB palette matching",
+  "threshold": 0.55,
+  "sources": 9,
+  "cases": 12240,
+  "baseline_failures": [],
+  "by_location": {
+    "bottom_frame": {
+      "total": 1440,
+      "reject": 781,
+      "accept": 659
+    },
+    "bottom_left_corner": {
+      "total": 1440,
+      "reject": 295,
+      "accept": 1145
+    },
+    "bottom_right_corner": {
+      "total": 1440,
+      "reject": 313,
+      "accept": 1127
+    },
+    "bottom_shadow": {
+      "total": 720,
+      "reject": 251,
+      "accept": 469
+    },
+    "left_side": {
+      "total": 1440,
+      "reject": 407,
+      "accept": 1033
+    },
+    "right_side": {
+      "total": 1440,
+      "reject": 391,
+      "accept": 1049
+    },
+    "top_frame": {
+      "total": 1440,
+      "reject": 922,
+      "accept": 518
+    },
+    "top_left_corner": {
+      "total": 1440,
+      "reject": 302,
+      "accept": 1138
+    },
+    "top_right_corner": {
+      "total": 1440,
+      "reject": 323,
+      "accept": 1117
+    }
+  },
+  "by_style": {
+    "bottom_frame": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "bottom_left_corner": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "bottom_right_corner": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "bottom_shadow": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "left_side": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "right_side": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "top_frame": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "top_left_corner": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    },
+    "top_right_corner": {
+      "total": 0,
+      "reject": 0,
+      "accept": 0
+    }
+  },
+  "accepted_examples": [
+    [
+      "top_frame",
+      "pixel_1",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "pixel_1",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "pixel_1",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "pixel_1",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2h",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2h",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2h",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2h",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2v",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2v",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2v",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_2v",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_4",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_4",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_4",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_4",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_4v",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_4v",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_4v",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_4v",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5h",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5h",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5h",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5h",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5v",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5v",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5v",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "line_5v",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_6",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_6",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_6",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "top_frame",
+      "block_6",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "pixel_1",
+      "dark_brown_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "pixel_1",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "pixel_1",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "pixel_1",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "pixel_1",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "pixel_1",
+      "palette_confuser",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2h",
+      "dark_brown_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2h",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2h",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2h",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2h",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2h",
+      "palette_confuser",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2v",
+      "charcoal_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2v",
+      "hp_green_flat",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2v",
+      "sandy_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2v",
+      "muted_texture",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2v",
+      "soft_tint",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ],
+    [
+      "bottom_frame",
+      "line_2v",
+      "palette_confuser",
+      false,
+      "Снимок экрана 2026-12-01 125659.png",
+      {}
+    ]
+  ]
+}

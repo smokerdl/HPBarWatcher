@@ -1,0 +1,50 @@
+{
+  "expected_xy": [
+    40,
+    37
+  ],
+  "search": {
+    "detected": true,
+    "candidate_count": 2,
+    "actual_xy": [
+      41,
+      37
+    ],
+    "actual_pixels": [
+      34,
+      81,
+      81
+    ],
+    "margin": 0.18292682926829268
+  },
+  "independent": [
+    {
+      "dx": -1,
+      "hp_mae": 1.50163,
+      "mana_mae": 0.83496,
+      "hp_max": 170,
+      "mana_max": 154
+    },
+    {
+      "dx": 0,
+      "hp_mae": 0.46911,
+      "mana_mae": 0.19675,
+      "hp_max": 120,
+      "mana_max": 4
+    },
+    {
+      "dx": 1,
+      "hp_mae": 0.39431,
+      "mana_mae": 0.33902,
+      "hp_max": 23,
+      "mana_max": 22
+    },
+    {
+      "dx": 2,
+      "hp_mae": 0.57805,
+      "mana_mae": 0.52114,
+      "hp_max": 35,
+      "mana_max": 33
+    }
+  ]
+}

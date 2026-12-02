@@ -1,0 +1,68 @@
+HP/ES renderer validation — 2026-12-01
+========================================
+
+Purpose
+-------
+Compare the current transparent renderer against lossless, original game HUD crops.
+All original files remain unchanged. Comparisons are RGB mean absolute error (MAE)
+after crop translation; MAE is the average absolute channel difference (0..255).
+These are diagnostic measurements, not a claim that every reference shares one
+pixel origin or exact scale.
+
+Results
+-------
+
+1) Снимок экрана 2026-12-01 132457.png
+   Labels: HP=100%, ES=0%.
+   Source crop: x=6..91, y=6..13.
+   Renderer: HP=100%, ES=0%.
+   Translation source -> renderer: dx=+2, dy=+2.
+   Compared crop: 86 x 8 pixels.
+   RGB MAE=0.252; max single-channel delta=17.
+   Interpretation: very close match for the HP-only bar and its frame.
+
+2) Снимок экрана 2026-12-01 131438.png
+   Labels: HP=100%, ES=50% (8/16).
+   Source crop: x=11..95, y=16..23.
+   Renderer: HP=100%, ES=50%.
+   Translation source -> renderer: dx=-2, dy=-8.
+   Compared crop: 85 x 8 pixels.
+   RGB MAE=0.254; max single-channel delta=11.
+   Interpretation: very close match for the half-ES overlay and frame.
+
+3) Снимок экрана 2026-12-01 145129.png
+   Labels: HP=28/54 = 51.85%, ES=0%.
+   Source crop: x=8..93, y=8..15.
+   Renderer: HP=51.85%, ES=0%.
+   Translation: dx=0, dy=0 (same canonical 101x30 crop coordinates).
+   Compared crop: 86 x 8 pixels.
+   RGB MAE=0.524; max single-channel delta=14.
+   Interpretation: close match for a partially depleted HP-only bar, including
+   the measured fill endpoint and frame.
+
+4) Снимок экрана 2026-12-01 125659.png
+   Labels: HP=23/54 ~=42.6%, ES=100%, Mana=100%.
+   Renderer: HP=42.6%, ES=100%.
+   Main body compared at source x=8..88, y=8..12, translated dx=+2, dy=+1.
+   RGB MAE=0.466; max single-channel delta=92.
+   The high maximum is localized at the HP/ES transition: source column x=42
+   contains ES-only pixels while the current rounded 82-pixel renderer places
+   the corresponding pixel in HP+ES. This is a one-column endpoint disagreement.
+   Also, the source right frame begins at x=89, one pixel earlier than the
+   canonical 82-pixel body alignment would predict. Do not silently normalize
+   this reference to the canonical width: its inner body appears to be 81 px
+   (x=8..88) while other lossless references support an 82-px body.
+   The renderer's global width and percentage rounding remain unchanged pending
+   another crop at the same scale or a confirmed native HUD measurement.
+
+Overall
+-------
+The existing HP-only, HP+ES, and ES-only palette/state model is strongly
+supported by three independent lossless comparisons. The full-ES/partial-HP
+reference also matches closely over the shared interior except for a one-pixel
+HP endpoint disagreement and a one-pixel narrower apparent body. Treat this as
+a reference-specific geometry/rounding question, not a reason to alter the
+renderer globally or touch the production detector.
+
+No production detector, resolution autoscaling, or trigger logic was changed.
+No commit or push was performed.
