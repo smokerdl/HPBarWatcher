@@ -134,7 +134,8 @@ def _has_independent_body_alignment(
     combined score prefer a shifted window; the untouched bar must still
     prefer that same window independently, otherwise the frame is rejected.
     """
-    local_scores = []
+    hp_scores = []
+    mana_scores = []
     for dy in (-1, 0, 1):
         for dx in (-1, 0, 1):
             body_x = candidate.body_x + dx
@@ -142,21 +143,19 @@ def _has_independent_body_alignment(
             hp_error, mana_error = _component_fit_errors(
                 image, body_x, body_y, config
             )
-            if hp_error is None or mana_error is None:
-                continue
-            local_scores.append((body_x, body_y, hp_error, mana_error))
+            # Do not discard an intact bar just because the other bar is
+            # partially occluded at this neighboring position. In particular,
+            # Mana can provide the true X/Y evidence when HP/ES rows disagree.
+            if hp_error is not None:
+                hp_scores.append((body_x, body_y, hp_error))
+            if mana_error is not None:
+                mana_scores.append((body_x, body_y, mana_error))
 
-    if not local_scores:
+    if not hp_scores or not mana_scores:
         return False
 
-    hp_best = min(
-        local_scores,
-        key=lambda item: (item[2], item[3], item[1], item[0]),
-    )
-    mana_best = min(
-        local_scores,
-        key=lambda item: (item[3], item[2], item[1], item[0]),
-    )
+    hp_best = min(hp_scores, key=lambda item: (item[2], item[1], item[0]))
+    mana_best = min(mana_scores, key=lambda item: (item[2], item[1], item[0]))
     expected = (candidate.body_x, candidate.body_y)
     return (
         (hp_best[0], hp_best[1]) == expected
