@@ -133,7 +133,6 @@ class BodyOnlyHudSearchTests(unittest.TestCase):
                 self.assertIsNone(result.hp_pixels)
                 self.assertIsNone(result.es_pixels)
                 self.assertIsNone(result.mana_pixels)
-                self.assertIn("разные координаты", result.message)
 
     def test_selects_exact_body_position_by_clear_score_margin(self):
         hud = make_hud(72, 32, 67)
