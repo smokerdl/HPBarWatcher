@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   tests:
-    name: Tests (${ matrix.os }})
+    name: Tests (${{ matrix.os }})
     strategy:
       fail-fast: false
       matrix:
@@ -26,7 +26,7 @@ jobs:
             python-version: "3.14"
             test-command: python -m pytest -v
 
-    runs-on: ${ matrix.os }}
+    runs-on: ${{ matrix.os }}
 
     steps:
       - name: Check out repository
@@ -35,7 +35,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: ${ matrix.python-version }}
+          python-version: ${{ matrix.python-version }}
 
       - name: Install development dependencies
         run: |
@@ -43,4 +43,4 @@ jobs:
           python -m pip install -r requirements-dev.txt
 
       - name: Run test suite
-        run: ${ matrix.test-command }}
+        run: ${{ matrix.test-command }}
