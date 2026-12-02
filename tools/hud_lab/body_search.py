@@ -72,6 +72,98 @@ def _validate_body_pair(image: NDArray[np.int16], body_x: int, body_y: int,
         mean_error=mean, max_error=max_error,
     )
 
+def _component_fit_errors(image: NDArray[np.int16], body_x: int, body_y: int,
+                         config: DetectorConfig) -> tuple[float | None, float | None]:
+    """Score HP/ES and Mana independently at one body-window position.
+
+    This score is deliberately computed from each bar's own five-row body.
+    It does not use a previous HUD coordinate, frame pixels, or a fixed screen
+    location. A None score means that the corresponding body's five rows do
+    not agree on one horizontal fill extent.
+    """
+    r = config.renderer
+    w, h = r.body_width, r.body_height
+    hp = image[body_y:body_y+h, body_x:body_x+w, :]
+    my = body_y + r.mana_y_offset
+    mana = image[my:my+h, body_x:body_x+w, :]
+    shape = (h, w, 3)
+    if hp.shape != shape or mana.shape != shape:
+        return None, None
+
+    hp_rows = tuple(_fit_hp_es_row(hp[j], j, r) for j in range(h))
+    mana_rows = tuple(_fit_mana_row(mana[j], j, r) for j in range(h))
+
+    hp_error = None
+    if len(set(hp_rows)) == 1:
+        hp_px, es_px = hp_rows[0]
+        palette = np.asarray(
+            (r.es_over_hp_rows, r.hp_rows, r.es_over_empty_rows, r.empty_rows),
+            dtype=np.int16,
+        )
+        states = np.full(w, 3, dtype=np.int8)
+        shared = min(hp_px, es_px)
+        states[:shared] = 0
+        if hp_px < es_px:
+            states[hp_px:es_px] = 2
+        elif es_px < hp_px:
+            states[es_px:hp_px] = 1
+        expected = palette[states].transpose(1, 0, 2)
+        hp_error = float(np.abs(hp - expected).mean())
+
+    mana_error = None
+    if len(set(mana_rows)) == 1:
+        mana_px = mana_rows[0]
+        palette = np.asarray((r.mana_rows, r.mana_empty_rows), dtype=np.int16)
+        states = np.ones(w, dtype=np.int8)
+        states[:mana_px] = 0
+        expected = palette[states].transpose(1, 0, 2)
+        mana_error = float(np.abs(mana - expected).mean())
+
+    return hp_error, mana_error
+
+
+def _has_independent_body_alignment(
+    image: NDArray[np.int16],
+    candidate: BodySearchCandidate,
+    config: DetectorConfig,
+) -> bool:
+    """Require HP/ES and Mana to independently prefer the same nearby position.
+
+    The check follows the candidate through the current global search. It is
+    not anchored to the last frame. A one-sided edge occlusion can make the
+    combined score prefer a shifted window; the untouched bar must still
+    prefer that same window independently, otherwise the frame is rejected.
+    """
+    local_scores = []
+    for dy in (-1, 0, 1):
+        for dx in (-1, 0, 1):
+            body_x = candidate.body_x + dx
+            body_y = candidate.body_y + dy
+            hp_error, mana_error = _component_fit_errors(
+                image, body_x, body_y, config
+            )
+            if hp_error is None or mana_error is None:
+                continue
+            local_scores.append((body_x, body_y, hp_error, mana_error))
+
+    if not local_scores:
+        return False
+
+    hp_best = min(
+        local_scores,
+        key=lambda item: (item[2], item[3], item[1], item[0]),
+    )
+    mana_best = min(
+        local_scores,
+        key=lambda item: (item[3], item[2], item[1], item[0]),
+    )
+    expected = (candidate.body_x, candidate.body_y)
+    return (
+        (hp_best[0], hp_best[1]) == expected
+        and (mana_best[0], mana_best[1]) == expected
+    )
+
+
 def search_hud_by_bodies(rgb: NDArray, config: DetectorConfig = DetectorConfig()) -> BodySearchResult:
     """Find exactly one aligned five-row HP/ES + Mana pair; ignore all frame pixels."""
     if rgb is None:
@@ -115,14 +207,28 @@ def search_hud_by_bodies(rgb: NDArray, config: DetectorConfig = DetectorConfig()
     if not accepted:
         return BodySearchResult(False, message="Пара тел HP/ES + Mana не прошла проверку")
 
-    # A one-pixel-shifted window can resemble the legal palette when the
-    # adjacent scene pixel is close to a body color. Rank using body pixels
-    # only; accept the best match only when its score is clearly separated.
+    # Rank by the combined body-only score, then verify that the two bars
+    # independently prefer the same position in the candidate's 3x3 vicinity.
+    # This prevents a one-sided mask on HP/ES from pulling the shared window
+    # away from an unoccluded Mana body (and vice versa).
     accepted.sort(key=lambda c: (c.mean_error, c.max_error, c.hud_y, c.hud_x))
     positions = [(c.hud_x, c.hud_y) for c in accepted]
     scores = tuple((c.hud_x, c.hud_y, round(c.mean_error, 6), c.max_error)
                    for c in accepted[:32])
     margin = None if len(accepted) == 1 else accepted[1].mean_error - accepted[0].mean_error
+
+    aligned = [
+        candidate for candidate in accepted
+        if _has_independent_body_alignment(image, candidate, config)
+    ]
+    if not aligned:
+        return BodySearchResult(
+            detected=False, candidate_count=len(accepted),
+            candidate_positions=tuple(positions[:32]), candidate_scores=scores,
+            score_margin=margin,
+            message="HP/ES и Mana предпочитают разные координаты — кадр отклонён",
+        )
+
     if margin is not None and margin < 0.10:
         return BodySearchResult(
             detected=False, candidate_count=len(accepted),
@@ -133,6 +239,6 @@ def search_hud_by_bodies(rgb: NDArray, config: DetectorConfig = DetectorConfig()
     return BodySearchResult(
         detected=True, candidate_count=len(accepted),
         candidate_positions=tuple(positions[:32]), candidate_scores=scores,
-        candidate=accepted[0], score_margin=margin,
-        message="Лучшая пара тел HP/ES + Mana однозначно подтверждена",
+        candidate=aligned[0], score_margin=margin,
+        message="Положение HUD подтверждено независимыми телами HP/ES и Mana",
     )
