@@ -80,44 +80,60 @@ class BodyOnlyHudSearchTests(unittest.TestCase):
 
     def test_rejects_one_sided_edge_occlusion_that_shifts_the_shared_window(self):
         cfg = RendererConfig()
-        hud = make_hud(42.6, 100, 100)
-        image = np.full(hud.shape, (174, 146, 111), dtype=np.uint8)
-
-        # Keep only the two bodies. The pixels immediately to their right are
-        # palette-like scene colors, so a one-pixel-shifted window can look
-        # plausible to a combined score even though Mana prefers the true X.
-        by, bx = cfg.body_y, cfg.body_x
-        my = by + cfg.mana_y_offset
-        image[by:by + cfg.body_height, bx:bx + cfg.body_width] = (
-            hud[by:by + cfg.body_height, bx:bx + cfg.body_width]
+        # Include the resource configurations from the real references where
+        # the previous cross-bar check incorrectly accepted an X+1 candidate.
+        states = (
+            (42.6, 100.0, 100.0),
+            (100.0, 0.0, 100.0),
+            (43 / 82 * 100, 0.0, 100.0),
+            (100.0, 0.0, 45 / 82 * 100),
         )
-        image[my:my + cfg.body_height, bx:bx + cfg.body_width] = (
-            hud[my:my + cfg.body_height, bx:bx + cfg.body_width]
-        )
-        for row in range(cfg.body_height):
-            image[by + row, bx + cfg.body_width] = np.clip(
-                np.asarray(cfg.es_over_empty_rows[row], dtype=np.int16) + 15,
-                0, 255,
-            ).astype(np.uint8)
-            image[my + row, bx + cfg.body_width] = np.clip(
-                np.asarray(cfg.mana_rows[row], dtype=np.int16) + 15,
-                0, 255,
-            ).astype(np.uint8)
+        for hp, es, mana in states:
+            with self.subTest(hp=hp, es=es, mana=mana):
+                hud = make_hud(hp, es, mana)
+                image = np.full(hud.shape, (174, 146, 111), dtype=np.uint8)
 
-        # Reproduce the 3x2 sandy-texture mask centred on the HP/ES left side.
-        yy, xx = np.indices((2, 3))
-        grain = ((xx * 17 + yy * 31 + (bx - 2) * 7 + (by + 1) * 11) % 13 - 6) * 2
-        patch = np.asarray((174, 146, 111), dtype=np.int16)[None, None, :] + grain[:, :, None]
-        image[by + 1:by + 3, bx:bx + 1, :] = np.clip(
-            patch[:, 2:3, :], 0, 255
-        ).astype(np.uint8)
+                # Keep only the two bodies. The pixels immediately to their
+                # right are palette-like scene colors.
+                by, bx = cfg.body_y, cfg.body_x
+                my = by + cfg.mana_y_offset
+                image[by:by + cfg.body_height, bx:bx + cfg.body_width] = (
+                    hud[by:by + cfg.body_height, bx:bx + cfg.body_width]
+                )
+                image[my:my + cfg.body_height, bx:bx + cfg.body_width] = (
+                    hud[my:my + cfg.body_height, bx:bx + cfg.body_width]
+                )
+                for row in range(cfg.body_height):
+                    image[by + row, bx + cfg.body_width] = np.clip(
+                        np.asarray(cfg.es_over_empty_rows[row], dtype=np.int16) + 15,
+                        0, 255,
+                    ).astype(np.uint8)
+                    image[my + row, bx + cfg.body_width] = np.clip(
+                        np.asarray(cfg.mana_rows[row], dtype=np.int16) + 15,
+                        0, 255,
+                    ).astype(np.uint8)
 
-        result = search_hud_by_bodies(image)
-        self.assertFalse(result.detected)
-        self.assertIsNone(result.hp_pixels)
-        self.assertIsNone(result.es_pixels)
-        self.assertIsNone(result.mana_pixels)
-        self.assertIn("разные координаты", result.message)
+                # Reproduce the 3x2 sandy-texture mask centred on the
+                # HP/ES left side. It overlaps the first body column in rows 1–2.
+                case_x, case_y = bx - 2, by + 1
+                yy, xx = np.indices((2, 3))
+                grain = (
+                    (xx * 17 + yy * 31 + case_x * 7 + case_y * 11) % 13 - 6
+                ) * 2
+                patch = (
+                    np.asarray((174, 146, 111), dtype=np.int16)[None, None, :]
+                    + grain[:, :, None]
+                )
+                image[by + 1:by + 3, bx:bx + 1, :] = np.clip(
+                    patch[:, 2:3, :], 0, 255
+                ).astype(np.uint8)
+
+                result = search_hud_by_bodies(image)
+                self.assertFalse(result.detected, result.message)
+                self.assertIsNone(result.hp_pixels)
+                self.assertIsNone(result.es_pixels)
+                self.assertIsNone(result.mana_pixels)
+                self.assertIn("разные координаты", result.message)
 
     def test_selects_exact_body_position_by_clear_score_margin(self):
         hud = make_hud(72, 32, 67)
