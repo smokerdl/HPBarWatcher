@@ -10,6 +10,7 @@ from PySide6.QtWidgets import (
     QCheckBox,
     QDoubleSpinBox,
     QFormLayout,
+    QGridLayout,
     QGroupBox,
     QHBoxLayout,
     QLabel,
@@ -22,9 +23,13 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from app.automation.keyboard_input import KeyBinding, KeyboardSender
-from app.automation.trigger_manager import ThresholdTrigger
-from app.config.settings import Region, ResourceSettings, load_settings, save_settings
+from app.automation.keyboard_input import (
+    KeyBinding, KeyboardSender, default_binding_for_label, label_for_binding,
+)
+from app.automation.trigger_manager import DualThresholdTrigger
+from app.config.settings import (
+    Region, ResourceSettings, load_settings, save_settings, scaled_bar_width,
+)
 from app.ui.key_capture import KeyCaptureButton
 from app.vision.bar_detector import BarDetector, ResourceReadout
 from app.vision.screen_capture import ScreenCapture
@@ -35,12 +40,12 @@ class MainWindow(QMainWindow):
     def __init__(self) -> None:
         super().__init__()
         self.setWindowTitle("HPBarWatcher — диагностика")
-        self.setMinimumSize(620, 590)
+        self.setMinimumSize(720, 900)
         self.settings = load_settings()
         self.capture: ScreenCapture | None = None
         self.detector = BarDetector(self.settings.bar_width_px)
         self._selector: RegionSelector | None = None
-        self.triggers = {name: ThresholdTrigger() for name in ("hp", "es", "mana")}
+        self.triggers = {name: DualThresholdTrigger() for name in ("hp", "es", "mana")}
         self.keyboard: KeyboardSender | None = None
         self.keyboard_error: str | None = None
         try:
@@ -84,33 +89,97 @@ class MainWindow(QMainWindow):
         layout.addWidget(region_box)
 
         settings_box = QGroupBox("Настройки ресурсов")
-        form = QFormLayout(settings_box)
-        self.resource_controls: dict[str, tuple[QCheckBox, QDoubleSpinBox, KeyCaptureButton]] = {}
-        for key, label, default_threshold, default_key in (
+        grid = QGridLayout(settings_box)
+        grid.setContentsMargins(12, 10, 12, 10)
+        grid.setHorizontalSpacing(12)
+        grid.setVerticalSpacing(8)
+        for column, width in enumerate((100, 82, 70, 110, 65, 125)):
+            grid.setColumnMinimumWidth(column, width)
+        grid.setColumnStretch(5, 1)
+        settings_box.setMinimumWidth(690)
+
+        ResourceControls = tuple[
+            QCheckBox, QDoubleSpinBox, KeyCaptureButton,
+            QCheckBox, QDoubleSpinBox, KeyCaptureButton,
+        ]
+        self.resource_controls: dict[str, ResourceControls] = {}
+        for resource_index, (key, label, default_threshold, default_key) in enumerate((
             ("hp", "HP", 30.0, "1"),
             ("es", "Энергощит", 20.0, "3"),
             ("mana", "Мана", 50.0, "2"),
-        ):
-            row = QWidget()
-            row_layout = QHBoxLayout(row)
-            row_layout.setContentsMargins(0, 0, 0, 0)
+        )):
+            first_row = resource_index * 2
+            resource_label = QLabel(label)
+            resource_label.setMinimumWidth(100)
+            resource_label.setAlignment(
+                Qt.AlignmentFlag.AlignLeft | Qt.AlignmentFlag.AlignVCenter
+            )
+
             enabled = QCheckBox("Вкл.")
+            enabled.setMinimumHeight(28)
+            second_enabled = QCheckBox("Вкл. 2")
+            second_enabled.setMinimumHeight(28)
+            second_enabled.setToolTip("Разрешить второе независимое действие для этого ресурса.")
+
+            threshold_label = QLabel("Порог 1:")
+            second_threshold_label = QLabel("Порог 2:")
+            for item in (threshold_label, second_threshold_label):
+                item.setAlignment(
+                    Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
+                )
+
             threshold = QDoubleSpinBox()
-            threshold.setRange(0.0, 100.0)
-            threshold.setDecimals(1)
-            threshold.setSuffix(" %")
-            threshold.setFixedWidth(105)
+            second_threshold = QDoubleSpinBox()
+            for spin in (threshold, second_threshold):
+                spin.setRange(0.0, 100.0)
+                spin.setDecimals(1)
+                spin.setSuffix(" %")
+                spin.setFixedSize(110, 28)
+
+            key_label = QLabel("Клав. 1:")
+            second_key_label = QLabel("Клав. 2:")
+            for item in (key_label, second_key_label):
+                item.setAlignment(
+                    Qt.AlignmentFlag.AlignRight | Qt.AlignmentFlag.AlignVCenter
+                )
             key_button = KeyCaptureButton(default_key)
-            row_layout.addWidget(enabled)
-            row_layout.addWidget(QLabel("Порог:"))
-            row_layout.addWidget(threshold)
-            row_layout.addWidget(QLabel("Клавиша:"))
-            row_layout.addWidget(key_button)
-            row_layout.addStretch(1)
-            form.addRow(label, row)
-            self.resource_controls[key] = (enabled, threshold, key_button)
+            second_key_button = KeyCaptureButton("F1")
+            key_button.setMinimumHeight(28)
+            second_key_button.setMinimumHeight(28)
+
+            grid.addWidget(resource_label, first_row, 0, 2, 1)
+            grid.addWidget(enabled, first_row, 1)
+            grid.addWidget(threshold_label, first_row, 2)
+            grid.addWidget(threshold, first_row, 3)
+            grid.addWidget(key_label, first_row, 4)
+            grid.addWidget(
+                key_button, first_row, 5, alignment=Qt.AlignmentFlag.AlignLeft
+            )
+
+            grid.addWidget(second_enabled, first_row + 1, 1)
+            grid.addWidget(second_threshold_label, first_row + 1, 2)
+            grid.addWidget(second_threshold, first_row + 1, 3)
+            grid.addWidget(second_key_label, first_row + 1, 4)
+            grid.addWidget(
+                second_key_button, first_row + 1, 5,
+                alignment=Qt.AlignmentFlag.AlignLeft,
+            )
+            grid.setRowMinimumHeight(first_row, 34)
+            grid.setRowMinimumHeight(first_row + 1, 34)
+
+            self.resource_controls[key] = (
+                enabled, threshold, key_button,
+                second_enabled, second_threshold, second_key_button,
+            )
             key_button.binding_changed.connect(
-                lambda label, scan, ext, resource=key: self._on_key_binding_changed(resource, label, scan, ext)
+                lambda label, scan, ext, modifier, resource=key: self._on_key_binding_changed(
+                    resource, label, scan, ext, modifier, action=1
+                )
+            )
+            second_key_button.binding_changed.connect(
+                lambda label, scan, ext, modifier, resource=key: self._on_key_binding_changed(
+                    resource, label, scan, ext, modifier, action=2
+                )
             )
         layout.addWidget(settings_box)
 
@@ -132,13 +201,9 @@ class MainWindow(QMainWindow):
 
         technical_box = QGroupBox("Параметры распознавания")
         technical_form = QFormLayout(technical_box)
-        self.width_spin = QSpinBox()
-        self.width_spin.setRange(40, 240)
-        self.width_spin.setSuffix(" px")
         self.interval_spin = QSpinBox()
         self.interval_spin.setRange(33, 250)
         self.interval_spin.setSuffix(" мс")
-        technical_form.addRow("Полная ширина полосы:", self.width_spin)
         technical_form.addRow("Интервал проверки:", self.interval_spin)
         layout.addWidget(technical_box)
 
@@ -199,6 +264,31 @@ class MainWindow(QMainWindow):
 
         self.setCentralWidget(root)
 
+    @staticmethod
+    def _restore_key_button(
+        button: KeyCaptureButton,
+        key_label: str,
+        scan_code: int,
+        extended: bool,
+        modifier: str | None,
+    ) -> None:
+        binding = (
+            KeyBinding(scan_code, extended, modifier)
+            if scan_code > 0
+            else default_binding_for_label(key_label)
+        )
+        if binding is None:
+            button.scan_code = 0
+            button.extended = extended
+            button.modifier = modifier
+            button.key_label = key_label
+        else:
+            button.scan_code = binding.scan_code
+            button.extended = binding.extended
+            button.modifier = binding.modifier
+            button.key_label = label_for_binding(binding)
+        button._refresh_text()
+
     def _load_controls(self) -> None:
         if self.settings.region:
             self._set_region_label(self.settings.region)
@@ -206,23 +296,31 @@ class MainWindow(QMainWindow):
         self.always_on_top_check.toggled.connect(self._on_always_on_top_toggled)
         self._apply_window_stacking(self.settings.always_on_top)
         for name, resource in (("hp", self.settings.hp), ("es", self.settings.es), ("mana", self.settings.mana)):
-            enabled, threshold, key_button = self.resource_controls[name]
+            (
+                enabled, threshold, key_button,
+                second_enabled, second_threshold, second_key_button,
+            ) = self.resource_controls[name]
             enabled.setChecked(resource.enabled)
             threshold.setValue(resource.threshold)
-            key_button.key_label = resource.key
-            if resource.scan_code:
-                key_button.scan_code = resource.scan_code
-                key_button.extended = resource.extended
-            key_button._refresh_text()
+            second_enabled.setChecked(resource.second_enabled)
+            second_threshold.setValue(resource.second_threshold)
+            self._restore_key_button(
+                key_button, resource.key, resource.scan_code,
+                resource.extended, resource.modifier,
+            )
+            self._restore_key_button(
+                second_key_button, resource.second_key, resource.second_scan_code,
+                resource.second_extended, resource.second_modifier,
+            )
             enabled.stateChanged.connect(self._save_controls)
             threshold.valueChanged.connect(self._save_controls)
+            second_enabled.stateChanged.connect(self._save_controls)
+            second_threshold.valueChanged.connect(self._save_controls)
         self.auto_actions_check.setChecked(self.settings.auto_actions_enabled)
         self.auto_actions_check.toggled.connect(self._on_auto_actions_toggled)
         self.hold_duration_spin.setValue(self.settings.key_hold_ms)
         self.hold_duration_spin.valueChanged.connect(self._save_controls)
-        self.width_spin.setValue(self.settings.bar_width_px)
         self.interval_spin.setValue(self.settings.poll_interval_ms)
-        self.width_spin.valueChanged.connect(self._save_controls)
         self.interval_spin.valueChanged.connect(self._save_controls)
         if self.keyboard is None:
             self.auto_actions_check.setEnabled(False)
@@ -274,31 +372,81 @@ class MainWindow(QMainWindow):
             message = "Автонажатия включены. Ожидается падение ресурса ниже порога; уже низкое значение само по себе не вызывает нажатие. Убедись, что именно игра находится на переднем плане."
         self.auto_status_label.setText(message)
 
-    def _on_key_binding_changed(self, resource: str, label: str, scan_code: int, extended: bool) -> None:
+    def _on_key_binding_changed(
+        self,
+        resource: str,
+        label: str,
+        scan_code: int,
+        extended: bool,
+        modifier: str,
+        *,
+        action: int = 1,
+    ) -> None:
         self._save_controls()
         self.status_label.setText(
-            f"{resource.upper()}: физическая клавиша {label}, scan code 0x{scan_code:02X}."
+            f"{resource.upper()}, действие {action}: назначено {label}, "
+            f"scan code 0x{scan_code:02X}."
         )
 
     def _save_controls(self, *_args) -> None:
         for name in ("hp", "es", "mana"):
-            enabled, threshold, key_button = self.resource_controls[name]
+            (
+                enabled, threshold, key_button,
+                second_enabled, second_threshold, second_key_button,
+            ) = self.resource_controls[name]
             setattr(
                 self.settings,
                 name,
                 ResourceSettings(
-                    enabled.isChecked(), threshold.value(), key_button.key_label,
-                    key_button.scan_code, key_button.extended
+                    enabled=enabled.isChecked(),
+                    threshold=threshold.value(),
+                    key=key_button.key_label,
+                    scan_code=key_button.scan_code,
+                    extended=key_button.extended,
+                    modifier=key_button.modifier,
+                    second_enabled=second_enabled.isChecked(),
+                    second_threshold=second_threshold.value(),
+                    second_key=second_key_button.key_label,
+                    second_scan_code=second_key_button.scan_code,
+                    second_extended=second_key_button.extended,
+                    second_modifier=second_key_button.modifier,
                 ),
             )
         self.settings.auto_actions_enabled = self.auto_actions_check.isChecked()
         self.settings.key_hold_ms = self.hold_duration_spin.value()
-        self.settings.bar_width_px = self.width_spin.value()
         self.settings.poll_interval_ms = self.interval_spin.value()
         try:
             save_settings(self.settings)
         except OSError as exc:
             self.status_label.setText(f"Не удалось сохранить настройки: {exc}")
+
+    def _screen_size_for_region(self) -> tuple[int, int] | None:
+        """Get physical monitor dimensions using the same MSS coordinates as capture."""
+        if self.settings.region is None:
+            return None
+        if self.capture is not None:
+            return self.capture.screen_size(self.settings.region)
+        temporary_capture = ScreenCapture()
+        try:
+            return temporary_capture.screen_size(self.settings.region)
+        finally:
+            temporary_capture.close()
+
+    def _update_effective_bar_width(self) -> None:
+        """Apply resolution scaling without modifying the saved calibration width."""
+        base_screen_width = self.settings.calibration_screen_width
+        current_size = self._screen_size_for_region()
+        if base_screen_width <= 0 or current_size is None:
+            return
+        effective_width = scaled_bar_width(
+            self.settings.bar_width_px, base_screen_width, current_size[0]
+        )
+        if effective_width == self.detector.bar_width_px:
+            return
+        self.detector.bar_width_px = effective_width
+        self.detector.reset()
+        for trigger in self.triggers.values():
+            trigger.reset()
 
     def _set_region_label(self, region: Region) -> None:
         self.region_label.setText(
@@ -322,6 +470,12 @@ class MainWindow(QMainWindow):
 
     def _region_selected(self, rect: QRect) -> None:
         self.settings.region = Region(rect.x(), rect.y(), rect.width(), rect.height())
+        # The base width belongs to the original calibration resolution.
+        # Selecting a new ROI must not silently redefine that reference.
+        if self.settings.calibration_screen_width <= 0:
+            screen_size = self._screen_size_for_region()
+            if screen_size is not None:
+                self.settings.calibration_screen_width, self.settings.calibration_screen_height = screen_size
         self._set_region_label(self.settings.region)
         self._save_controls()
         self.show()
@@ -338,7 +492,13 @@ class MainWindow(QMainWindow):
         except Exception as exc:
             QMessageBox.critical(self, "Ошибка захвата экрана", str(exc))
             return
-        self.detector = BarDetector(self.width_spin.value())
+        if self.settings.calibration_screen_width <= 0:
+            screen_size = self._screen_size_for_region()
+            if screen_size is not None:
+                self.settings.calibration_screen_width, self.settings.calibration_screen_height = screen_size
+                save_settings(self.settings)
+        self.detector = BarDetector(self.settings.bar_width_px)
+        self._update_effective_bar_width()
         for trigger in self.triggers.values():
             trigger.reset()
         self.timer.start(self.interval_spin.value())
@@ -367,6 +527,7 @@ class MainWindow(QMainWindow):
         if self.capture is None or self.settings.region is None:
             return
         try:
+            self._update_effective_bar_width()
             frame = self.capture.capture(self.settings.region)
             self._show_preview(frame)
             result = self.detector.detect(frame)
@@ -381,45 +542,77 @@ class MainWindow(QMainWindow):
             and self.keyboard is not None
             and self.keyboard.foreground_is_external()
         )
-        actions: list[str] = []
+        pending: list[tuple[float, str, int, KeyCaptureButton]] = []
+
         for name, value in values.items():
-            enabled, threshold, key_button = self.resource_controls[name]
-            should_fire = self.triggers[name].update(
+            (
+                enabled, threshold, key_button,
+                second_enabled, second_threshold, second_key_button,
+            ) = self.resource_controls[name]
+            fired_actions = self.triggers[name].update(
                 value,
                 threshold.value(),
+                second_threshold.value(),
                 detected=result.detected,
                 enabled=enabled.isChecked() and foreground_ok,
+                second_enabled=second_enabled.isChecked(),
             )
-            if not should_fire:
-                continue
+            for action_index in fired_actions:
+                if action_index == 0:
+                    pending.append((threshold.value(), name, 1, key_button))
+                else:
+                    pending.append((second_threshold.value(), name, 2, second_key_button))
+
+        # A large drop can cross both thresholds between two polls. Queue every
+        # crossing, highest threshold first, so actions are emitted in fall order.
+        pending.sort(key=lambda item: item[0], reverse=True)
+        actions: list[str] = []
+        queued: list[tuple[str, int, float, KeyCaptureButton, KeyBinding]] = []
+
+        for threshold_value, name, action_index, key_button in pending:
             if self.keyboard is None or key_button.scan_code <= 0:
-                action = f"{name.upper()}: физическая клавиша не назначена"
-                actions.append(action)
-                self.last_action_label.setText("Последняя попытка: " + action)
+                actions.append(
+                    f"{name.upper()}, действие {action_index}: физическая клавиша не назначена"
+                )
                 continue
             try:
-                sent = self.keyboard.tap(
-                    KeyBinding(key_button.scan_code, key_button.extended),
+                binding = KeyBinding(
+                    key_button.scan_code, key_button.extended, key_button.modifier
+                )
+            except ValueError as exc:
+                actions.append(
+                    f"{name.upper()}, действие {action_index}: некорректная клавиша ({exc})"
+                )
+                continue
+            queued.append((name, action_index, threshold_value, key_button, binding))
+
+        if queued and self.keyboard is not None:
+            try:
+                accepted = self.keyboard.tap_sequence(
+                    [item[4] for item in queued],
                     self.hold_duration_spin.value(),
                 )
-                if sent:
-                    action = (
-                        f"{name.upper()} ниже {threshold.value():g}% → "
-                        f"{key_button.key_label} ({self.hold_duration_spin.value()} мс)"
-                    )
-                    actions.append(action)
-                    self.last_action_label.setText("Последнее срабатывание: " + action)
+                if accepted:
+                    for name, action_index, threshold_value, key_button, _binding in queued:
+                        actions.append(
+                            f"{name.upper()} · действие {action_index} ниже "
+                            f"{threshold_value:g}% → {key_button.key_label} "
+                            f"({self.hold_duration_spin.value()} мс)"
+                        )
                 else:
-                    action = (
-                        f"{name.upper()}: порог пересечён, но SendInput не отправил клавишу. "
-                        "Возможно, в момент нажатия изменился фокус окна или эта клавиша ещё удерживается."
+                    actions.extend(
+                        f"{name.upper()}, действие {action_index}: нажатие не поставлено в очередь "
+                        "(изменился фокус окна)"
+                        for name, action_index, _threshold, _button, _binding in queued
                     )
-                    actions.append(action)
-                    self.last_action_label.setText("Последняя попытка: " + action)
             except (OSError, ValueError) as exc:
-                action = f"Ошибка отправки {name.upper()}: {exc}"
-                actions.append(action)
-                self.last_action_label.setText("Последняя попытка: " + action)
+                actions.extend(
+                    f"Ошибка отправки {name.upper()}, действие {action_index}: {exc}"
+                    for name, action_index, _threshold, _button, _binding in queued
+                )
+
+        if actions:
+            self.last_action_label.setText("Последние действия: " + " · ".join(actions))
         return actions
 
     def _show_preview(self, frame: np.ndarray) -> None:
@@ -432,12 +625,16 @@ class MainWindow(QMainWindow):
 
     def _show_readout(self, result: ResourceReadout) -> None:
         if not result.detected:
-            for trigger in self.triggers.values():
-                trigger.reset()
+            # A single frame rejected by an established position track is
+            # uncertain, not proof the HUD disappeared. Keep trigger arming
+            # through the short tracking grace period; ordinary misses still reset.
+            if not result.preserve_triggers:
+                for trigger in self.triggers.values():
+                    trigger.reset()
             for key in self.value_bars:
                 self.value_bars[key].setValue(0)
                 self.value_labels[key].setText("—")
-            self.status_label.setText("HP-бар не обнаружен. Это состояние не считается нулевым HP.")
+            self.status_label.setText(result.message)
             self._refresh_auto_status(detected=False)
             return
         values = {"hp": result.hp, "es": result.es, "mana": result.mana}

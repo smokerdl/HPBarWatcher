@@ -13,3 +13,6 @@ build/
 # PyInstaller artifacts
 /build/
 /dist/
+
+# Local HUD research data; compact regression fixtures are versioned under tests/fixtures
+/lab_data/
