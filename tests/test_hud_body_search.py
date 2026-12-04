@@ -6,6 +6,10 @@ import numpy as np
 
 from tools.hud_lab.body_search import search_hud_by_bodies
 from tools.hud_lab.render_hp_es import RendererConfig, render_hud
+from app.vision.bar_detector import BarDetector
+from app.vision.hud_body_detector import (
+    HUDSearchConfig, _fit_hp_es_body_with_row_consensus,
+)
 
 
 def decode_rgba_png(png: bytes) -> np.ndarray:
@@ -75,6 +79,42 @@ class BodyOnlyHudSearchTests(unittest.TestCase):
         self.assertTrue(result.detected, result.message)
         self.assertEqual((result.candidate.hud_x, result.candidate.hud_y), (x + 8, y + 8))
         self.assertEqual((result.hp_pixels, result.es_pixels, result.mana_pixels), (41, 21, 62))
+
+    def test_application_accepts_one_ambiguous_hp_es_row_at_full_fill(self):
+        hud = make_hud(100, 100, 100)
+        config = RendererConfig()
+        # This is the upper-row color measured in the problematic character's
+        # full-HP/full-ES capture. On its own, it slightly prefers ES-only,
+        # while the other four rows and the complete body identify 100/100.
+        hud[
+            config.body_y,
+            config.body_x : config.body_x + config.body_width,
+        ] = (127, 190, 160)
+
+        readout = BarDetector().detect(hud)
+
+        self.assertTrue(readout.detected, readout.message)
+        self.assertEqual((readout.hp, readout.es, readout.mana), (100.0, 100.0, 100.0))
+        self.assertEqual((readout.bar_x, readout.hp_y), (8, 11.0))
+
+    def test_hp_es_consensus_fallback_rejects_two_conflicting_rows(self):
+        config = RendererConfig()
+        body = np.empty(
+            (config.body_height, config.body_width, 3),
+            dtype=np.int16,
+        )
+        for row in range(config.body_height):
+            if row < 2:
+                color = config.es_over_empty_rows[row]
+            else:
+                color = config.es_over_hp_rows[row]
+            body[row, :, :] = color
+
+        fit = _fit_hp_es_body_with_row_consensus(
+            body, HUDSearchConfig().renderer
+        )
+
+        self.assertIsNone(fit)
 
     def test_selects_exact_body_position_by_clear_score_margin(self):
         hud = make_hud(72, 32, 67)

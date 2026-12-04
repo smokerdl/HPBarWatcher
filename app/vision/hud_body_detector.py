@@ -377,6 +377,65 @@ def _fit_mana_row(row: NDArray[np.int16], row_index: int, renderer: object) -> i
     return int(np.argmin(prefix[0] + prefix[1, -1] - prefix[1]))
 
 
+def _expected_hp_es_body(
+    renderer: object,
+    width: int,
+    hp_pixels: int,
+    es_pixels: int,
+) -> NDArray[np.int16]:
+    palette = np.asarray(
+        (
+            renderer.es_over_hp_rows,
+            renderer.hp_rows,
+            renderer.es_over_empty_rows,
+            renderer.empty_rows,
+        ),
+        dtype=np.int16,
+    )
+    states = np.full(width, 3, dtype=np.int8)
+    shared = min(hp_pixels, es_pixels)
+    states[:shared] = 0
+    if hp_pixels < es_pixels:
+        states[hp_pixels:es_pixels] = 2
+    elif es_pixels < hp_pixels:
+        states[es_pixels:hp_pixels] = 1
+    return palette[states].transpose(1, 0, 2)
+
+
+def _fit_hp_es_body_with_row_consensus(
+    body: NDArray[np.int16],
+    renderer: object,
+) -> tuple[int, int, NDArray[np.int16]] | None:
+    """Fit HP/ES rows, tolerating one ambiguous row only with full-body proof.
+
+    Normally all five rows must independently choose identical HP/ES endpoints.
+    A single outlier is accepted only when the other four rows agree AND the
+    exhaustive full-body score independently selects that same pair. The final
+    per-pixel max/mean error checks still include every row.
+    """
+    height, width = body.shape[:2]
+    row_fits = tuple(
+        _fit_hp_es_row(body[row], row, renderer) for row in range(height)
+    )
+    consensus = max(set(row_fits), key=row_fits.count)
+    if row_fits.count(consensus) < height - 1:
+        return None
+
+    if len(set(row_fits)) == 1:
+        hp_pixels, es_pixels = consensus
+        expected = _expected_hp_es_body(
+            renderer, width, hp_pixels, es_pixels
+        )
+        return hp_pixels, es_pixels, expected
+
+    hp_pixels, es_pixels, expected, _mean_error, _max_error = _fit_hp_es_body(
+        body, renderer
+    )
+    if (hp_pixels, es_pixels) != consensus:
+        return None
+    return hp_pixels, es_pixels, expected
+
+
 def _validate_body_pair(
     image: NDArray[np.int16],
     body_x: int,
@@ -392,35 +451,13 @@ def _validate_body_pair(
     if hp.shape != expected_shape or mana.shape != expected_shape:
         return None
 
-    # Each row is fitted independently. If all five HP/ES rows and all five
-    # Mana rows select the same endpoints, their sum has the same global
-    # optimum as the former full-body fit. This makes the redundant second
-    # O(width?) body fit unnecessary without relaxing row agreement.
-    hp_rows = tuple(_fit_hp_es_row(hp[row], row, renderer) for row in range(height))
+    hp_fit = _fit_hp_es_body_with_row_consensus(hp, renderer)
     mana_rows = tuple(_fit_mana_row(mana[row], row, renderer) for row in range(height))
-    if len(set(hp_rows)) != 1 or len(set(mana_rows)) != 1:
+    if hp_fit is None or len(set(mana_rows)) != 1:
         return None
 
-    hp_px, es_px = hp_rows[0]
+    hp_px, es_px, hp_expected = hp_fit
     mana_px = mana_rows[0]
-
-    hp_palette = np.asarray(
-        (
-            renderer.es_over_hp_rows,
-            renderer.hp_rows,
-            renderer.es_over_empty_rows,
-            renderer.empty_rows,
-        ),
-        dtype=np.int16,
-    )
-    hp_states = np.full(width, 3, dtype=np.int8)
-    shared = min(hp_px, es_px)
-    hp_states[:shared] = 0
-    if hp_px < es_px:
-        hp_states[hp_px:es_px] = 2
-    elif es_px < hp_px:
-        hp_states[es_px:hp_px] = 1
-    hp_expected = hp_palette[hp_states].transpose(1, 0, 2)
 
     mana_palette = np.asarray(
         (renderer.mana_rows, renderer.mana_empty_rows),
@@ -518,6 +555,7 @@ def _validate_body_pairs_batch(
         first_mana: NDArray[np.intp] | None = None
         error_sums = np.zeros(n, dtype=np.int64)
         max_errors = np.zeros(n, dtype=np.int16)
+        hp_es_fallback_indices: list[int] = []
         mean_error_limit = (
             config.max_mean_absolute_error * (2 * height * width * 3)
         )
@@ -590,11 +628,20 @@ def _validate_body_pairs_batch(
                 first_mana[active] = mana_fill
             else:
                 assert first_hp is not None and first_es is not None and first_mana is not None
-                consistent = (
+                hp_consistent = (
                     (hp_fill == first_hp[active])
                     & (es_fill == first_es[active])
-                    & (mana_fill == first_mana[active])
                 )
+                mana_consistent = mana_fill == first_mana[active]
+                # Mana remains strict. One ambiguous HP/ES row can take the
+                # narrow scalar fallback, which requires a 4/5 row majority
+                # and the same optimum from the complete five-row body.
+                use_hp_es_fallback = (~hp_consistent) & mana_consistent
+                if np.any(use_hp_es_fallback):
+                    hp_es_fallback_indices.extend(
+                        int(index) for index in active[use_hp_es_fallback]
+                    )
+                consistent = hp_consistent & mana_consistent
                 active = active[consistent]
                 hp_fill = hp_fill[consistent]
                 es_fill = es_fill[consistent]
@@ -646,6 +693,16 @@ def _validate_body_pairs_batch(
             if active.size == 0:
                 break
 
+        for fallback_index in hp_es_fallback_indices:
+            candidate = _validate_body_pair(
+                image,
+                int(xs[fallback_index]),
+                int(ys[fallback_index]),
+                config,
+            )
+            if candidate is not None:
+                output.append(candidate)
+
         if active.size == 0:
             continue
 
@@ -691,29 +748,12 @@ def _component_fit_errors(
     if hp.shape != expected_shape or mana.shape != expected_shape:
         return None, None
 
-    hp_rows = tuple(_fit_hp_es_row(hp[row], row, renderer) for row in range(height))
+    hp_fit = _fit_hp_es_body_with_row_consensus(hp, renderer)
     mana_rows = tuple(_fit_mana_row(mana[row], row, renderer) for row in range(height))
 
     hp_error = None
-    if len(set(hp_rows)) == 1:
-        hp_px, es_px = hp_rows[0]
-        palette = np.asarray(
-            (
-                renderer.es_over_hp_rows,
-                renderer.hp_rows,
-                renderer.es_over_empty_rows,
-                renderer.empty_rows,
-            ),
-            dtype=np.int16,
-        )
-        states = np.full(width, 3, dtype=np.int8)
-        shared = min(hp_px, es_px)
-        states[:shared] = 0
-        if hp_px < es_px:
-            states[hp_px:es_px] = 2
-        elif es_px < hp_px:
-            states[es_px:hp_px] = 1
-        expected = palette[states].transpose(1, 0, 2)
+    if hp_fit is not None:
+        _hp_px, _es_px, expected = hp_fit
         hp_error = float(np.abs(hp - expected).mean())
 
     mana_error = None
