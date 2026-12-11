@@ -805,6 +805,59 @@ def _has_independent_body_alignment(
     )
 
 
+_CANDIDATE_OVERLAP_COVERAGE = 0.97
+
+
+def _candidate_sort_key(candidate: BodySearchCandidate) -> tuple[float, int, int, int]:
+    return (
+        candidate.mean_error,
+        candidate.max_error,
+        candidate.hud_y,
+        candidate.hud_x,
+    )
+
+
+def _candidate_body_overlap_coverage(
+    first: BodySearchCandidate,
+    second: BodySearchCandidate,
+    renderer: object,
+) -> float:
+    """Return the fraction of the two resource bodies shared by both windows.
+
+    Compare the HP and Mana strips as two separate rectangles. The empty gap
+    between them is not part of the evidence, and a one-pixel vertical offset
+    must not be mistaken for the same HUD position.
+    """
+    overlap_x = max(0, renderer.body_width - abs(first.body_x - second.body_x))
+    overlap_y = max(0, renderer.body_height - abs(first.body_y - second.body_y))
+    shared_pixels = 2 * overlap_x * overlap_y
+    total_pixels = 2 * renderer.body_width * renderer.body_height
+    return shared_pixels / total_pixels
+
+
+def _group_overlapping_candidates(
+    candidates: list[BodySearchCandidate],
+    renderer: object,
+) -> list[BodySearchCandidate]:
+    """Keep the best-scoring representative of each nearly identical window.
+
+    Candidates are processed from best to worst, so each group's first member
+    is its representative. A candidate joins a group only when at least 97%
+    of the HP and Mana body pixels overlap the representative. This collapses
+    adjacent scan offsets of the same bars without merging distinct HUDs.
+    """
+    representatives: list[BodySearchCandidate] = []
+    for candidate in sorted(candidates, key=_candidate_sort_key):
+        if any(
+            _candidate_body_overlap_coverage(candidate, representative, renderer)
+            >= _CANDIDATE_OVERLAP_COVERAGE
+            for representative in representatives
+        ):
+            continue
+        representatives.append(candidate)
+    return representatives
+
+
 def search_hud_bodies(
     rgb: NDArray,
     config: HUDSearchConfig = HUDSearchConfig(),
@@ -866,9 +919,9 @@ def search_hud_bodies(
             message="HUD \u043d\u0435 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d: \u043f\u0430\u0440\u0430 \u0442\u0435\u043b HP/ES + Mana \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u0430",
         )
 
-    # The coarse score is a lower bound on final mean_error. Evaluate the
-    # most promising windows first, stopping only after the remaining lower
-    # bounds cannot displace the best two candidates or the best aligned one.
+    # The coarse score is a lower bound on final mean_error. Nearby scan
+    # offsets often describe the same physical pair of bars, so early-stop
+    # decisions are based on distinct spatial groups rather than raw windows.
     possible_costs = window_cost[possible[:, 0], min_x + possible[:, 1]]
     order = np.argsort(possible_costs, kind="stable")
     candidate_xs = (min_x + possible[order, 1]).astype(np.intp, copy=False)
@@ -895,30 +948,31 @@ def search_hud_bodies(
                 ):
                     aligned.append(candidate)
 
-        if len(candidates) < 2 or not aligned:
+        if not candidates or not aligned:
             continue
 
-        candidates.sort(
-            key=lambda item: (
-                item.mean_error,
-                item.max_error,
-                item.hud_y,
-                item.hud_x,
-            )
-        )
-        aligned.sort(
-            key=lambda item: (
-                item.mean_error,
-                item.max_error,
-                item.hud_y,
-                item.hud_x,
-            )
-        )
+        candidate_groups = _group_overlapping_candidates(candidates, renderer)
+        aligned_groups = _group_overlapping_candidates(aligned, renderer)
+        if not candidate_groups or not aligned_groups:
+            continue
 
         next_lower_bound = (
             float("inf") if end == len(order) else float(lower_bounds[end])
         )
-        safe_cutoff = max(candidates[1].mean_error, aligned[0].mean_error)
+        if len(candidate_groups) >= 2:
+            # Keep the exact best-versus-second-group score margin.
+            safe_cutoff = max(
+                candidate_groups[1].mean_error,
+                aligned_groups[0].mean_error,
+            )
+        else:
+            # No distinct rival has appeared. Any remaining window whose
+            # lower bound is above best + ambiguity_margin cannot change the
+            # acceptance decision, so we can stop without scanning the tail.
+            safe_cutoff = max(
+                candidate_groups[0].mean_error + config.ambiguity_margin,
+                aligned_groups[0].mean_error,
+            )
         if next_lower_bound > safe_cutoff:
             break
 
@@ -928,37 +982,23 @@ def search_hud_bodies(
             message="\u041f\u0430\u0440\u0430 \u0442\u0435\u043b HP/ES + Mana \u043d\u0435 \u043f\u0440\u043e\u0448\u043b\u0430 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443",
         )
 
-    candidates.sort(
-        key=lambda item: (
-            item.mean_error,
-            item.max_error,
-            item.hud_y,
-            item.hud_x,
-        )
-    )
-    aligned.sort(
-        key=lambda item: (
-            item.mean_error,
-            item.max_error,
-            item.hud_y,
-            item.hud_x,
-        )
-    )
-    positions = tuple((item.hud_x, item.hud_y) for item in candidates[:32])
+    candidate_groups = _group_overlapping_candidates(candidates, renderer)
+    aligned_groups = _group_overlapping_candidates(aligned, renderer)
+    positions = tuple((item.hud_x, item.hud_y) for item in candidate_groups[:32])
     scores = tuple(
         (item.hud_x, item.hud_y, round(item.mean_error, 6), item.max_error)
-        for item in candidates[:32]
+        for item in candidate_groups[:32]
     )
     margin = (
         None
-        if len(candidates) == 1
-        else candidates[1].mean_error - candidates[0].mean_error
+        if len(candidate_groups) == 1
+        else candidate_groups[1].mean_error - candidate_groups[0].mean_error
     )
 
-    if not aligned:
+    if not aligned_groups:
         return BodySearchResult(
             detected=False,
-            candidate_count=len(candidates),
+            candidate_count=len(candidate_groups),
             candidate_positions=positions,
             candidate_scores=scores,
             score_margin=margin,
@@ -968,7 +1008,7 @@ def search_hud_bodies(
     if margin is not None and margin < config.ambiguity_margin:
         return BodySearchResult(
             detected=False,
-            candidate_count=len(candidates),
+            candidate_count=len(candidate_groups),
             candidate_positions=positions,
             candidate_scores=scores,
             score_margin=margin,
@@ -977,10 +1017,10 @@ def search_hud_bodies(
 
     return BodySearchResult(
         detected=True,
-        candidate_count=len(candidates),
+        candidate_count=len(candidate_groups),
         candidate_positions=positions,
         candidate_scores=scores,
-        candidate=aligned[0],
+        candidate=aligned_groups[0],
         score_margin=margin,
         message="????????? HUD ???????????? ???????????? ?????? HP/ES ? Mana",
     )

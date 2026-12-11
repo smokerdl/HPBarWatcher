@@ -1,3 +1,4 @@
+import base64
 import struct
 import unittest
 import zlib
@@ -8,7 +9,9 @@ from tools.hud_lab.body_search import search_hud_by_bodies
 from tools.hud_lab.render_hp_es import RendererConfig, render_hud
 from app.vision.bar_detector import BarDetector
 from app.vision.hud_body_detector import (
-    HUDSearchConfig, _fit_hp_es_body_with_row_consensus,
+    BodyOnlyHUDDetector,
+    HUDSearchConfig,
+    _fit_hp_es_body_with_row_consensus,
 )
 
 
@@ -40,6 +43,25 @@ def decode_rgba_png(png: bytes) -> np.ndarray:
 def make_hud(hp: float, es: float, mana: float) -> np.ndarray:
     _, _, png = render_hud(hp, es, mana)
     return decode_rgba_png(png)
+
+
+def make_full_es_overlap_capture() -> np.ndarray:
+    """Rebuild a minimal noisy capture of the 2026-12-11 full-ES case.
+
+    The compressed payload contains only the two 5x84-pixel resource strips
+    from the user's control screenshot; no desktop or game-scene pixels.
+    """
+    encoded = (
+        "eNrrvXiw9+LBPuzoAAq6hCGCJouGkAUJmoCsBlk7msn4HYBmBaZ7YMhcWVaQgy16UWbUogwgCUdRQHIxWHAxCgMZERREaEcViVqMxfAovFrIdgay4Wiy5kqyguxslovdIMgCCeHnYooTVDBQGnEpg/jdrTHQrTEIhgJhKAgDgcUbkKQasCoLwlATiKQXL0JXTJ5FmH7BgkwUZfjYWUtWTClGoKkwcmrxyuGFVqAgY5DfWUQtW8GoTdSqVdSqbYQgUFnHzibjsY4ItHaYIUh+l/KaI+UJRLOlPIhA7ljRrCGFQA42U5QVYGcVtagCIfMqESKRGQgJm1WCkCkQVUCRSTkUwUVMKyHKIFpEzClGyFabIVtdgdvqSqxWQ/I7v3osrxoeFIfKIMiNw5AlUiUmlzwbYQy4v9TREZ9GrLGiNB8HKwDEtsDi"
+    )
+    strips = np.frombuffer(
+        zlib.decompress(base64.b64decode(encoded)), dtype=np.uint8
+    ).reshape(10, 84, 3)
+    rng = np.random.default_rng(1)
+    capture = rng.integers(0, 256, size=(46, 119, 3), dtype=np.uint8)
+    capture[18:23, 19:103] = strips[:5]
+    capture[26:31, 19:103] = strips[5:]
+    return capture
 
 
 class BodyOnlyHudSearchTests(unittest.TestCase):
@@ -96,6 +118,19 @@ class BodyOnlyHudSearchTests(unittest.TestCase):
         self.assertTrue(readout.detected, readout.message)
         self.assertEqual((readout.hp, readout.es, readout.mana), (100.0, 100.0, 100.0))
         self.assertEqual((readout.bar_x, readout.hp_y), (8, 11.0))
+
+    def test_full_es_detection_groups_adjacent_windows_of_the_same_bars(self):
+        capture = make_full_es_overlap_capture()
+
+        body_result = BodyOnlyHUDDetector().detect(capture)
+        readout = BarDetector().detect(capture)
+
+        self.assertTrue(body_result.detected, body_result.message)
+        self.assertEqual(body_result.candidate_count, 1)
+        self.assertIsNone(body_result.score_margin)
+        self.assertEqual((body_result.candidate.hud_x, body_result.candidate.hud_y), (17, 17))
+        self.assertTrue(readout.detected, readout.message)
+        self.assertEqual((readout.hp, readout.es, readout.mana), (100.0, 100.0, 100.0))
 
     def test_hp_es_consensus_fallback_rejects_two_conflicting_rows(self):
         config = RendererConfig()
